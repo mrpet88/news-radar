@@ -89,6 +89,10 @@ export interface Lane {
   // `trusted`: every post belongs in this lane, keyword match or not.
   feeds?: { name: string; url: string; trusted?: boolean }[];
   trustedFeedWeight?: number; // base score for an unmatched post from a trusted feed
+  // Groups that put an item in this lane outright, whatever another lane would score
+  // it — unless one of `claimsUnless` also matches. See scoreItem.
+  claims?: string[][];
+  claimsUnless?: string[][];
   maxPerDigest: number;    // hard cap on rows this lane contributes to the email
 }
 

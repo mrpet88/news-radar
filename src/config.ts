@@ -88,6 +88,19 @@ export const lanes: Lane[] = [
     // Base score for a trusted-feed post that matched no keyword: the adjacent
     // tier's weight, so a matched post still ranks above it.
     trustedFeedWeight: 4,
+    // Overlap the weights cannot settle. "AI-powered testing tools for QA engineers"
+    // matches the AI lane's core terms (mcp, llm) but only QA's adjacent ones, so it
+    // was scored as AI. Testing tools and posts in testing subreddits are QA however
+    // much they mention AI; matched against title, summary and source ("r/…").
+    claims: [
+      ["r/softwaretesting"], ["r/qualityassurance"],
+      ["testing tool"], ["testing framework"], ["test automation"], ["qa engineer"],
+    ],
+    // ...except testing *of* AI agents, which is AI news and stays in that lane.
+    claimsUnless: [
+      ["agent", "eval"], ["agent", "evaluation"], ["agent", "reliability"],
+      ["evaluating", "agent"], ["testing ai agent"], ["agent testing"],
+    ],
   },
   {
     id: "ai",
@@ -100,7 +113,9 @@ export const lanes: Lane[] = [
           ["ai", "agent"], ["agentic"], ["agent", "framework"],
           ["mcp"], ["model", "context", "protocol"],
           ["claude"], ["anthropic"],
-          ["tool", "use"], ["function", "calling"],
+          // A phrase, not two words: ["tool", "use"] matched any post saying "use"
+          // and "tool" anywhere — "worth it to migrate to this tool? … use it daily".
+          ["tool use"], ["function", "calling"],
           ["llm", "eval"], ["agent", "eval"], ["evals"],
           ["prompt", "caching"], ["context", "window"],
           ["coding", "agent"], ["autonomous", "agent"],

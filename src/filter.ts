@@ -73,7 +73,13 @@ export function scoreItem(item: Item, lanes: Lane[]): Item | null {
 
   let best: { lane: string; tier: string; score: number } | null = null;
 
-  for (const lane of lanes) {
+  // A lane that claims the item is the only one it is scored against.
+  const claimant = lanes.find((l) =>
+    l.claims?.some((g) => groupMatches(body, g)) &&
+    !l.claimsUnless?.some((g) => groupMatches(body, g)) &&
+    !matchAny(body, l.excludeKeywords));
+
+  for (const lane of claimant ? [claimant] : lanes) {
     // Exclusions scan the full text — a single pharma/crypto signal kills the item
     // for that lane regardless of how well the keywords matched.
     if (matchAny(body, lane.excludeKeywords)) continue;
@@ -97,6 +103,9 @@ export function scoreItem(item: Item, lanes: Lane[]): Item | null {
     if (lane && feed?.trusted && !matchAny(body, lane.excludeKeywords))
       best = { lane: lane.id, tier: "source", score: lane.trustedFeedWeight ?? 4 };
   }
+  // A claimed item is on-topic by construction too, keyword tier or not.
+  if (!best && claimant)
+    best = { lane: claimant.id, tier: "source", score: claimant.trustedFeedWeight ?? 4 };
 
   if (!best) return null;
   // Recency can pull a match below zero; that item is old enough to not be news.
