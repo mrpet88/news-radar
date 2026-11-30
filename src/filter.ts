@@ -73,11 +73,12 @@ export function scoreItem(item: Item, lanes: Lane[]): Item | null {
 
   let best: { lane: string; tier: string; score: number } | null = null;
 
-  // A lane that claims the item is the only one it is scored against.
+  // A lane that claims the item is the only one it is scored against — so when
+  // that lane excludes it, it is dropped rather than falling through to another
+  // (a testing-subreddit career post must not resurface as AI news).
   const claimant = lanes.find((l) =>
     l.claims?.some((g) => groupMatches(body, g)) &&
-    !l.claimsUnless?.some((g) => groupMatches(body, g)) &&
-    !matchAny(body, l.excludeKeywords));
+    !l.claimsUnless?.some((g) => groupMatches(body, g)));
 
   for (const lane of claimant ? [claimant] : lanes) {
     // Exclusions scan the full text — a single pharma/crypto signal kills the item
@@ -104,7 +105,7 @@ export function scoreItem(item: Item, lanes: Lane[]): Item | null {
       best = { lane: lane.id, tier: "source", score: lane.trustedFeedWeight ?? 4 };
   }
   // A claimed item is on-topic by construction too, keyword tier or not.
-  if (!best && claimant)
+  if (!best && claimant && !matchAny(body, claimant.excludeKeywords))
     best = { lane: claimant.id, tier: "source", score: claimant.trustedFeedWeight ?? 4 };
 
   if (!best) return null;

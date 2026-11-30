@@ -74,7 +74,8 @@ Sibling project: `job-radar`, same shape, same delivery pattern.
 - **A lane's `claims` override scoring.** An item matching a claim group (and no
   `claimsUnless` group) is scored only against that lane. That is how AI-powered
   testing tools and testing-subreddit posts stay QA although AI core terms outweigh
-  QA's adjacent ones.
+  QA's adjacent ones. A claimed item the lane *excludes* is dropped, never re-scored
+  against another lane — otherwise QA career posts resurface as AI.
 
 ## Channel status (verified 2026-09-24; reddit 2026-11-30)
 

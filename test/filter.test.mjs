@@ -59,3 +59,32 @@ test("testing AI agents stays AI, even from a testing subreddit", () => {
   }), lanes);
   assert.equal(got?.lane, "ai");
 });
+
+// Career posts dominate r/QualityAssurance; they are not QA news, and a claimed
+// post the QA lane excludes must not fall through to the AI lane instead.
+for (const [title, summary] of [
+  ["QA tester job", ""],
+  ["**Title: [Open to Work] Automation Test Engineer | Java | Selenium | API Testing | 2+ Years", ""],
+  ["Anyone at Amazon? What’s the interview process like for a Quality Assurance Tech (QAT) or QAE?", "One of my friend preparing for an Amazon Quality Assurance Engineer interview."],
+  ["Need some advice about career path", "I work with Playwright Automation. How can I transition to testing LLMs or Gen AI agents in general?"],
+  ["Advice to upskill", ""],
+]) {
+  test(`a career post is dropped: ${title.slice(0, 40)}`, () => {
+    const got = scoreItem(item({
+      channel: "reddit", laneHint: "qa", source: "r/QualityAssurance",
+      url: `https://www.reddit.com/r/QualityAssurance/comments/${encodeURIComponent(title)}/`,
+      title, summary,
+    }), lanes);
+    assert.equal(got, null);
+  });
+}
+
+test("a testing post that mentions a CI job is still QA", () => {
+  const got = scoreItem(item({
+    channel: "exa", source: "dev.to",
+    url: "https://dev.to/x/flaky-tests",
+    title: "I Asked an LLM to Find Our Flaky Tests. The Final Version Runs on 80 Lines of Rules",
+    summary: "For a nightly job that is two runs; for a job that runs every 15 minutes the window is wider.",
+  }), lanes);
+  assert.equal(got?.lane, "qa");
+});

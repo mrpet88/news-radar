@@ -63,6 +63,12 @@ export const lanes: Lane[] = [
       // matched they were the first thing through.
       "job offer", "job hunt", "job search", "opportunity", "part time", "resume", "cv",
       "internship", "hiring", "salary",
+      // Phrases, not bare "job"/"career"/"interview": a flaky-test post's "nightly
+      // job" or a tester's "over my career" is not a career post.
+      "open to work", "qa job", "tester job", "testing job", "my job", "new job", "first job",
+      "job market", "career path", "career advice", "career change", "career switch",
+      "career transition", "interview process", "interview prep", "interview question",
+      "upskill", "upskilling",
     ],
     // Exa rewards a description of the ideal *page*, not keywords — and it has no
     // date filter, so "recently published blog post" is the only recency lever we
