@@ -153,56 +153,61 @@ async function collectGithub(lane) {
   return items;
 }
 
-// ── reddit: the public Atom feed, no browser needed ───────────────────────────
-// Replaced `opencli reddit subreddit`, which timed out most runs from 2026-09-13.
-// `.json` answers 403 without a session; `.rss` answers 200.
+// ── reddit: via the Arctic Shift archive, no browser needed ───────────────────
+// Reddit closed anonymous access on 2026-11-18: every `/r/<sub>/new/.rss` (even
+// the front page's) answers 404 "Not Found" from rss.reddit.com, `.json` answers
+// 403 and old.reddit redirects to a login page. Its official API needs a
+// registered, approved app. Arctic Shift mirrors posts within minutes, free and
+// without a key, so it stands in for the feed.
 //
-// Anonymous feed access gets about one request per rate-limit window (~60s), so
-// each lane asks for all its subreddits in one combined `r/a+b` feed and a 429
-// waits out the reset the response announces. The feed carries no score, so
-// `points` is gone for reddit items.
-const REDDIT_MAX_WAIT_S = 75;
+// One request per subreddit, bounded by `after`: an unbounded search times out
+// server-side ("Timeout. Maybe slow down a bit", HTTP 422), so that answer gets one
+// retry. Only the fields used are requested, which keeps post authors out of the
+// payload and so out of this public repo.
+const REDDIT_API = "https://arctic-shift.photon-reddit.com/api/posts/search";
+const REDDIT_WINDOW_H = 72;
 
-async function redditFeed(url) {
+async function redditPosts(sub) {
+  const qs = new URLSearchParams({
+    subreddit: sub,
+    after: new Date(Date.now() - REDDIT_WINDOW_H * 3_600_000).toISOString(),
+    limit: String(collector.redditPostsPerSub),
+    sort: "desc",
+    fields: "id,title,selftext,created_utc,subreddit",
+  });
   for (let attempt = 0; ; attempt++) {
-    const res = await fetch(url, {
-      headers: { "user-agent": UA, accept: "application/atom+xml" },
+    const res = await fetch(`${REDDIT_API}?${qs}`, {
+      headers: { "user-agent": UA, accept: "application/json" },
       signal: AbortSignal.timeout(collector.timeoutMs.reddit),
     });
-    if (res.ok) return res.text();
-    const reset = Number(res.headers.get("x-ratelimit-reset"));
-    if (res.status !== 429 || attempt > 0 || !(reset <= REDDIT_MAX_WAIT_S)) {
-      throw new Error(`HTTP ${res.status}${res.status === 429 ? ` (rate limit resets in ${reset}s)` : ""}`);
-    }
-    await new Promise((r) => setTimeout(r, (reset + 1) * 1000));
+    const body = await res.json().catch(() => ({}));
+    if (res.ok && Array.isArray(body.data)) return body.data;
+    if (res.status !== 422 || attempt > 0) throw new Error(`r/${sub}: HTTP ${res.status}${body.error ? ` (${body.error})` : ""}`);
+    await new Promise((r) => setTimeout(r, 3000));
   }
 }
 
 async function collectReddit(lane) {
-  const subs = lane.subreddits ?? [];
-  if (subs.length === 0) return [];
-  const limit = collector.redditPostsPerSub * subs.length;
-  const xml = await redditFeed(`https://www.reddit.com/r/${subs.join("+")}/new/.rss?limit=${limit}`);
-  // The entry body ends with "submitted by /u/<name> [link] [comments]". Cut it
-  // before parsing: post authors stay out of this public repo. The content is
-  // entity-encoded, so no literal "<" can occur before its closing tag.
-  const anon = xml.replace(/submitted by[\s\S]*?(?=<\/content>)/g, "");
   const items = [];
-  for (const r of parseFeed(anon, "reddit", limit)) {
-    // A combined feed mixes subreddits; the permalink says which one each post is.
-    const sub = /\/r\/([^/]+)\//.exec(r.url)?.[1];
-    const publishedAt = r.publishedAt && !Number.isNaN(Date.parse(r.publishedAt))
-      ? new Date(r.publishedAt).toISOString() : undefined;
-    items.push(mkItem({
-      channel: "reddit",
-      title: r.title,
-      url: r.url,
-      source: sub ? `r/${sub}` : `r/${subs.join("+")}`,
-      // Post bodies are HTML escaped twice over (`&amp;amp;`); parseFeed undoes one.
-      summary: stripHtml(r.summary) || undefined,
-      publishedAt,
-    }));
+  let failure;
+  for (const sub of lane.subreddits ?? []) {
+    let posts;
+    try { posts = await redditPosts(sub); } catch (e) { failure ??= e; continue; }
+    for (const p of posts) {
+      if (!p.title || !p.id) continue;
+      items.push(mkItem({
+        channel: "reddit",
+        title: stripHtml(p.title),
+        url: `https://www.reddit.com/r/${p.subreddit ?? sub}/comments/${p.id}/`,
+        source: `r/${p.subreddit ?? sub}`,
+        // Self-text is entity-encoded markdown; link posts and removed ones carry none.
+        summary: stripHtml(p.selftext).replace(/^\[(removed|deleted)\]$/, "").slice(0, 400) || undefined,
+        publishedAt: p.created_utc ? new Date(p.created_utc * 1000).toISOString() : undefined,
+      }));
+    }
   }
+  // One dead subreddit must not hide the other; only an empty lane is a failure.
+  if (items.length === 0 && failure) throw failure;
   return items;
 }
 

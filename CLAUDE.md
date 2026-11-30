@@ -65,18 +65,21 @@ Sibling project: `job-radar`, same shape, same delivery pattern.
   the half-hourly ticks plus the `gate` job that holds one until 12:00 Amsterdam. Jobs
   check out the branch tip, not `github.sha`: a tick queued behind the noon run would
   otherwise read stale state and mail again.
-- **Reddit's anonymous feed allows about one request a minute.** Each lane fetches one
-  combined `r/a+b/new/.rss`, and a 429 waits out `x-ratelimit-reset`. Authors are cut
-  from the entry body before parsing.
+- **Reddit closed anonymous access on 2026-11-18.** Every `.rss` feed answers 404
+  "Not Found", `.json` 403, old.reddit redirects to login. The channel reads the
+  Arctic Shift archive instead: one request per subreddit, always with an `after`
+  bound (unbounded searches time out with HTTP 422). Its `fields=` rejects
+  `permalink`, so the URL is built from `id`; requesting only named fields keeps
+  authors out of the payload.
 
-## Channel status (verified 2026-09-24; reddit 2026-11-09)
+## Channel status (verified 2026-09-24; reddit 2026-11-30)
 
 | channel | runs on | state | notes |
 |---|---|---|---|
 | exa | Actions | working | ~36/run; hosted endpoint, no key |
 | rss | Actions | working | 4 QA + 3 AI feeds; `martinfowler.com/feed.atom` refuses connections and is out |
 | github | Actions | working | job token; star floor 120, else `--sort updated` returns only fresh personal repos |
-| reddit | Actions | moved 2026-11-09 | public `/new/.rss`, one combined feed per lane (~32/run from the Mac); first Actions run pending verification |
+| reddit | Actions | working | Arctic Shift archive, last 72h, 8 per subreddit, no key (~29/run); Reddit's own feeds 404 since 2026-11-18 |
 | news | Actions | working | 10 feeds across 4 sections, ~150/run |
 | marktplaats | Actions | working | `/lrp/api/search`, no key; ~130/run after subcategory filters |
 | twitter | local only | **disabled** | needs OpenCLI + logged-in Chrome; ~1 keeper per 24 — see README |

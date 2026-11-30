@@ -158,7 +158,7 @@ crowd the other out of the email entirely.
 | `exa` | semantic web search | Actions | nothing (hosted MCP endpoint) |
 | `rss` | curated publisher feeds | Actions | nothing |
 | `github` | `gh search repos` | Actions | the job token |
-| `reddit` | named subreddits, public feed | Actions | nothing |
+| `reddit` | named subreddits, via the Arctic Shift archive | Actions | nothing |
 | `twitter` | X search | a local machine | Chrome logged in to x.com — **disabled by default** |
 | `news` | publisher RSS feeds (newspaper) | Actions | nothing |
 | `marktplaats` | Marktplaats search API (newspaper) | Actions | nothing |
@@ -293,7 +293,7 @@ generated files made every push a conflict with no meaningful side to prefer.
 | `535 BadCredentials` from SMTP | app password stored with Google's non-breaking spaces |
 | no email, dashboard still updating | freshness gate — check the Collect step of the Actions run |
 | "BROKEN" heartbeat email | no fresh collection for 48h+ — check the Collect step of the Actions run |
-| reddit failed with HTTP 403/429 | Reddit refused or rate-limited the runner's feed request |
+| reddit failed with HTTP 422 | Arctic Shift timed out on the search; one retry is built in |
 | no email at noon | GitHub delayed every tick; the gate job's log says what each tick decided |
 | a channel reports "skipped" | precondition unmet (credential absent) |
 | digest keeps re-sending the same items | `seen-history.json` is not being committed back |

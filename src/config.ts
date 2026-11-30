@@ -249,7 +249,7 @@ export const collector = {
   enabled: ["exa", "github", "rss", "reddit", "news", "marktplaats"] as string[],
 
   // Where each enabled channel runs. Everything enabled needs nothing but the
-  // network (exa is Exa's hosted MCP endpoint, no key; reddit is its public feed),
+  // network (exa is Exa's hosted MCP endpoint, no key; reddit is the Arctic Shift archive),
   // so Actions collects it all and no local machine is involved. A channel left out
   // of this list would have to be collected locally with REACH_SIDE=mac into
   // data/reach-mac.json — only twitter, which needs a logged-in Chrome, and it is off.
