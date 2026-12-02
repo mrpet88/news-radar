@@ -30,9 +30,10 @@ on:
   # late (a 06:37 UTC cron landed anywhere from 11:08 to 16:03 UTC), so one cron at
   # noon would mean an afternoon email. Instead there are many ticks through the
   # morning and the `gate` job below picks one: a tick that lands between 10:00 and
-  # 12:00 waits until 12:00 and delivers; a tick after 12:00 delivers at once
-  # unless today's run already happened; every other tick ends in seconds. The
-  # range covers 12:00 in both CET (11:00 UTC) and CEST (10:00 UTC).
+  # 12:00 waits until 12:00 and delivers; any later tick, up to 10:00 the next
+  # morning, delivers at once unless that day's run already happened; every other
+  # tick ends in seconds. The range covers 12:00 in both CET (11:00 UTC) and CEST
+  # (10:00 UTC).
   schedule:
     - cron: "17,47 5-12 * * *"
 
@@ -63,17 +64,27 @@ jobs:
           TZ: Europe/Amsterdam
         run: |
           if [ "${{ github.event_name }}" != "schedule" ]; then echo "go=true" >> "$GITHUB_OUTPUT"; exit 0; fi
-          today=$(date +%F); now=$(date +%H%M)
-          # Today's run already happened: a digest went out today, or a render was
-          # committed today at or after 12:00 (a quiet day sends nothing but still renders).
-          sent=$(node -e 'try { const s = require("./data/digest-state.json"); console.log(new Date(s.lastDigestAt).toLocaleDateString("en-CA", { timeZone: "Europe/Amsterdam" })) } catch {}')
-          rendered=$(git log -1 --format=%cd --date=format-local:'%F %H%M' -- data/items.json)
-          if [ "$sent" = "$today" ] || { [ "${rendered% *}" = "$today" ] && [ "${rendered#* }" -ge 1200 ]; }; then
-            echo "today's lunchtime run already happened"; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
+          # A delivery day runs 10:00 to 10:00, not midnight to midnight: GitHub has
+          # started a day's only tick at 00:54 the next morning, and a midnight
+          # boundary threw that day away as "too early". A tick before 10:00 now
+          # belongs to the day before and delivers it if it never went out.
+          # src/config.ts `delivery.dayStartHour` must match.
+          nowts=$(date +%s)
+          day_of() { date -d "@$(( $1 - 10 * 3600 ))" +%F; }
+          today=$(day_of "$nowts"); now=$(date -d "@$nowts" +%H%M)
+          # The day's run already happened: a digest went out that day, or a render was
+          # committed in it outside 10:00–12:00 (a quiet day sends nothing but still
+          # renders; a render before noon is a manual run, not the delivery).
+          sent=$(node -e 'try { const t = Date.parse(require("./data/digest-state.json").lastDigestAt); if (t) console.log(Math.floor(t / 1000)) } catch {}')
+          rendered=$(git log -1 --format=%ct -- data/items.json)
+          rt=${rendered:+$(date -d "@$rendered" +%H%M)}
+          if { [ -n "$sent" ] && [ "$(day_of "$sent")" = "$today" ]; } ||
+             { [ -n "$rendered" ] && [ "$(day_of "$rendered")" = "$today" ] && { [ "$rt" -ge 1200 ] || [ "$rt" -lt 1000 ]; }; }; then
+            echo "the $today run already happened"; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0
           fi
-          if [ "$now" -lt 1000 ]; then echo "too early ($now)"; echo "go=false" >> "$GITHUB_OUTPUT"; exit 0; fi
-          if [ "$now" -lt 1200 ]; then
-            wait=$(( $(date -d "$today 12:00" +%s) - $(date +%s) ))
+          if [ "$now" -lt 1000 ]; then echo "the $today run never happened: delivering it now ($now)"; fi
+          if [ "$now" -ge 1000 ] && [ "$now" -lt 1200 ]; then
+            wait=$(( $(date -d "$(date -d "@$nowts" +%F) 12:00" +%s) - nowts ))
             echo "waiting ${wait}s until 12:00"; sleep "$wait"
           fi
           echo "go=true" >> "$GITHUB_OUTPUT"

@@ -159,7 +159,10 @@ export interface DigestDecision {
 export function sentTodayAlready(state: DigestState, forced: boolean): boolean {
   const trigger = process.env.NEWS_RADAR_TRIGGER || "manual";
   if (forced || trigger === "manual" || !delivery.oneAutoDigestPerDay || !state.lastDigestAt) return false;
-  const day = (d: Date) => d.toLocaleDateString("en-CA", { timeZone: delivery.timezone });
+  // A delivery day starts at dayStartHour, as in the workflow's gate: a run GitHub
+  // starts at 00:54 delivers the day before, and must not use up today's digest.
+  const day = (d: Date) => new Date(d.getTime() - delivery.dayStartHour * 3.6e6)
+    .toLocaleDateString("en-CA", { timeZone: delivery.timezone });
   return day(new Date(state.lastDigestAt)) === day(new Date());
 }
 

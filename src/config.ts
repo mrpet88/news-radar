@@ -231,6 +231,10 @@ export const delivery = {
   // workflow's gate job already lets only one tick a day through at 12:00; this is
   // the second line of defence. Manual runs are exempt.
   oneAutoDigestPerDay: true,
+  // ...where a "day" runs from this hour to this hour in `timezone`, not midnight to
+  // midnight, so a run GitHub starts after midnight still delivers the day it
+  // missed. Must match the 10:00 in the workflow's gate job.
+  dayStartHour: 10,
   // Hard ceiling on email rows across all lanes, after per-lane caps apply.
   maxRows: 12,
   // Items older than this never enter the digest, even if newly seen.

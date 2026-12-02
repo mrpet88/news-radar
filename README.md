@@ -52,6 +52,10 @@ cron would mean an afternoon email. The workflow instead ticks every 30 minutes 
 between 10:00 and 12:00 local waits until 12:00 and then delivers; one that lands after
 12:00 delivers at once unless today's run already happened; every other tick ends in
 seconds. If GitHub delays every tick past noon, the email comes with the first one.
+A delivery day runs from 10:00 to 10:00, so a tick GitHub starts after midnight (it
+has started a day's only tick at 00:54 the next morning) still delivers the day it
+missed, without using up the new day's noon email. A day with no tick at all is not
+recovered: in practice GitHub starts about one of the sixteen ticks a day.
 A run started by hand from the Actions tab skips the gate and always may send.
 
 The **freshness gate** still applies: an email is only sent when the merged collection
