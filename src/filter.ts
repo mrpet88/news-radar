@@ -113,7 +113,9 @@ export function scoreItem(item: Item, lanes: Lane[]): Item | null {
 
   if (!best) return null;
   // Recency can pull a match below zero; that item is old enough to not be news.
-  const raw = (best.score + recencyAdjustment(item)) * (channelWeight[item.channel] ?? 1);
+  // A lane may weigh channels its own way: QA ranks articles above forum posts.
+  const laneWeight = lanes.find((l) => l.id === best!.lane)?.channelWeight?.[item.channel];
+  const raw = (best.score + recencyAdjustment(item)) * (laneWeight ?? channelWeight[item.channel] ?? 1);
   const score = Math.round(raw * 10) / 10;
   if (score <= 0) return null;
   return { ...item, lane: best.lane, tier: best.tier, score };

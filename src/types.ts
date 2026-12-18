@@ -96,6 +96,8 @@ export interface Lane {
   // Claim groups whose items are on-topic even with no keyword match: they enter the
   // lane at `trustedFeedWeight`. Other claims only decide the lane, never admission.
   trustedClaims?: string[][];
+  // Per-channel score multipliers for this lane, over the global `channelWeight`.
+  channelWeight?: Record<string, number>;
   maxPerDigest: number;    // hard cap on rows this lane contributes to the email
 }
 

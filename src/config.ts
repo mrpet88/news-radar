@@ -120,6 +120,11 @@ export const lanes: Lane[] = [
       ["r/qualityassurance", "test"], ["r/qualityassurance", "tested"],
       ["r/qualityassurance", "testing"], ["r/qualityassurance", "bug"],
     ],
+    // Articles first. With the global weights a fresh testing-subreddit question
+    // (10.8) outranked a recent post by a trusted testing writer (6.9) and most Exa
+    // articles, so Reddit filled the 6 QA slots. At these weights a recent article
+    // outranks any Reddit post or repo; Reddit and GitHub keep the global weights.
+    channelWeight: { rss: 2.0, exa: 1.8 },
   },
   {
     id: "ai",

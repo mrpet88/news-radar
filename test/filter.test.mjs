@@ -127,3 +127,20 @@ test("a keyword-free r/softwaretesting post still lands in QA", () => {
   }), lanes);
   assert.equal(got?.lane, "qa");
 });
+
+test("a recent article by a testing writer outranks a fresh testing-subreddit post", () => {
+  const daysAgo = (n) => new Date(Date.now() - n * 86_400_000).toISOString();
+  const blog = scoreItem(item({
+    channel: "rss", laneHint: "qa", source: "Dan Ashby",
+    url: "https://danashby.co.uk/quality-is-a-system", publishedAt: daysAgo(7),
+    title: "Quality Isn't an Activity… It's a System!",
+  }), lanes);
+  const forum = scoreItem(item({
+    channel: "reddit", laneHint: "qa", source: "r/softwaretesting",
+    url: "https://www.reddit.com/r/softwaretesting/comments/x/loadrunner/",
+    title: "Have you tried using LoadRunner TruClient for browser-level load testing?",
+  }), lanes);
+  assert.equal(blog?.lane, "qa");
+  assert.equal(forum?.lane, "qa");
+  assert.ok(blog.score > forum.score, `${blog.score} vs ${forum.score}`);
+});
