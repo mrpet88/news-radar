@@ -85,7 +85,7 @@ Sibling project: `job-radar`, same shape, same delivery pattern.
 | channel | runs on | state | notes |
 |---|---|---|---|
 | exa | Actions | working | ~36/run; hosted endpoint, no key |
-| rss | Actions | working | 4 QA + 3 AI feeds; `martinfowler.com/feed.atom` refuses connections and is out |
+| rss | Actions | working | 9 QA + 3 AI feeds; `martinfowler.com/feed.atom` refuses connections and is out |
 | github | Actions | working | job token; star floor 120, else `--sort updated` returns only fresh personal repos |
 | reddit | Actions | working | Arctic Shift archive, last 72h, 8 per subreddit, no key (~29/run); Reddit's own feeds 404 since 2026-11-18 |
 | news | Actions | working | 10 feeds across 4 sections, ~150/run |

@@ -80,6 +80,8 @@ export const lanes: Lane[] = [
       "recently published blog post about software test strategy or quality engineering leadership",
       "recent engineering blog post about shift-left testing practices in a real team",
       "recent blog post about flaky tests and test suite reliability at scale",
+      "recent article about risk-based testing or test leadership in a software engineering organization",
+      "recent blog post by a test lead or quality engineering manager about how their team's testing practice changed",
     ],
     githubQueries: ["test automation framework", "contract testing"],
     subreddits: ["QualityAssurance", "softwaretesting"],
@@ -93,6 +95,16 @@ export const lanes: Lane[] = [
       { name: "Alan Page", url: "https://angryweasel.com/blog/feed/", trusted: true },
       { name: "Dan Ashby", url: "https://danashby.co.uk/feed/", trusted: true },
       { name: "James Bach", url: "https://www.satisfice.com/feed", trusted: true },
+      // Added 2026-12-18; each posted in 2026.
+      { name: "Michael Bolton", url: "https://developsense.com/feed", trusted: true },
+      { name: "Maaret Pyhäjärvi", url: "https://visible-quality.blogspot.com/feeds/posts/default", trusted: true },
+      { name: "The Test Eye", url: "http://thetesteye.com/blog/feed/", trusted: true },
+      { name: "Lisa Crispin", url: "https://lisacrispin.com/feed/", trusted: true },
+      { name: "Alan Richardson", url: "https://www.eviltester.com/index.xml", trusted: true },
+      // Tried and left out (2026-12-18): Angie Jones (now mostly AI), Gojko Adzic
+      // (no QA matches), and the Cypress, mabl and Applitools blogs. Vendor posts are
+      // product news and AI listicles, and at QA's rss weight a "Cypress Ambassador
+      // Spotlight" outranked real articles.
     ],
     // Base score for a trusted-feed post that matched no keyword: the adjacent
     // tier's weight, so a matched post still ranks above it.
