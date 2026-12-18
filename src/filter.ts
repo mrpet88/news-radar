@@ -104,8 +104,11 @@ export function scoreItem(item: Item, lanes: Lane[]): Item | null {
     if (lane && feed?.trusted && !matchAny(body, lane.excludeKeywords))
       best = { lane: lane.id, tier: "source", score: lane.trustedFeedWeight ?? 4 };
   }
-  // A claimed item is on-topic by construction too, keyword tier or not.
-  if (!best && claimant && !matchAny(body, claimant.excludeKeywords))
+  // An item claimed by a trusted claim (a source that is on-topic by construction)
+  // gets in without a keyword. Any other claim only decided the lane: admitting every
+  // claimed item let r/QualityAssurance's career and pharma posts fill the QA lane.
+  if (!best && claimant && claimant.trustedClaims?.some((g) => groupMatches(body, g)) &&
+      !matchAny(body, claimant.excludeKeywords))
     best = { lane: claimant.id, tier: "source", score: claimant.trustedFeedWeight ?? 4 };
 
   if (!best) return null;

@@ -69,6 +69,9 @@ export const lanes: Lane[] = [
       "job market", "career path", "career advice", "career change", "career switch",
       "career transition", "interview process", "interview prep", "interview question",
       "upskill", "upskilling",
+      // Seen getting through in December: job seekers and layoffs.
+      "for hire", "referral", "opportunities", "made redundant", "unemployed", "laid off",
+      "layoff", "yoe", "interviewing", "restarting my career", "proof my career",
     ],
     // Exa rewards a description of the ideal *page*, not keywords — and it has no
     // date filter, so "recently published blog post" is the only recency lever we
@@ -106,6 +109,16 @@ export const lanes: Lane[] = [
     claimsUnless: [
       ["agent", "eval"], ["agent", "evaluation"], ["agent", "reliability"],
       ["evaluating", "agent"], ["testing ai agent"], ["agent testing"],
+    ],
+    // Claims that also admit a post with no QA keyword. r/softwaretesting's
+    // keyword-free posts are testing content ("my tests stayed green because one of
+    // them protected the bug"); r/QualityAssurance's are mostly job hunting and
+    // pharma QA, so a post from there gets in only if it talks about tests or bugs
+    // (career posts that do are caught by the exclusions above).
+    trustedClaims: [
+      ["r/softwaretesting"],
+      ["r/qualityassurance", "test"], ["r/qualityassurance", "tested"],
+      ["r/qualityassurance", "testing"], ["r/qualityassurance", "bug"],
     ],
   },
   {

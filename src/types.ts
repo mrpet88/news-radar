@@ -93,6 +93,9 @@ export interface Lane {
   // it — unless one of `claimsUnless` also matches. See scoreItem.
   claims?: string[][];
   claimsUnless?: string[][];
+  // Claim groups whose items are on-topic even with no keyword match: they enter the
+  // lane at `trustedFeedWeight`. Other claims only decide the lane, never admission.
+  trustedClaims?: string[][];
   maxPerDigest: number;    // hard cap on rows this lane contributes to the email
 }
 

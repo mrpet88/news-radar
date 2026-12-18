@@ -88,3 +88,42 @@ test("a testing post that mentions a CI job is still QA", () => {
   }), lanes);
   assert.equal(got?.lane, "qa");
 });
+
+// December: a keyword-free r/QualityAssurance post was admitted on its subreddit
+// alone, so job hunting filled the QA lane. Only r/softwaretesting is trusted that far.
+const rq = (title, summary = "") => item({
+  channel: "reddit", laneHint: "qa", source: "r/QualityAssurance",
+  url: `https://www.reddit.com/r/QualityAssurance/comments/${encodeURIComponent(title)}/`,
+  title, summary,
+});
+
+test("keyword-free r/QualityAssurance posts are dropped", () => {
+  for (const t of ["Looking for referrals.", "Seeking Guidance on Restarting My Career",
+    "I built a free, searchable Korean Pharmacopoeia (English version)"])
+    assert.equal(scoreItem(rq(t), lanes), null, t);
+});
+
+test("job-seeking posts with QA words are dropped", () => {
+  for (const t of [
+    "[FOR HIRE] Software QA Tester | 3 Years of Experience | Manual & AI-Assisted Automation",
+    "SDET 3 with 8 YOE, interviewing after a long gap. What are QA technical rounds like now with AI?",
+    "Looking for Job Opportunities – QA Engineer / Senior QA Engineer | Mumbai",
+    "Unemployed QA here, bored of sitting at my desk. Got any testing work you never got around to?",
+    "Made redundant today 🙃",
+  ]) assert.equal(scoreItem(rq(t), lanes), null, t);
+});
+
+test("a r/QualityAssurance post that matches a QA keyword stays QA", () => {
+  const got = scoreItem(rq("What's the one browser-specific bug that made it to production for you this year?",
+    "Our Playwright suite passed on Chromium but Safari broke checkout."), lanes);
+  assert.equal(got?.lane, "qa");
+});
+
+test("a keyword-free r/softwaretesting post still lands in QA", () => {
+  const got = scoreItem(item({
+    channel: "reddit", laneHint: "qa", source: "r/softwaretesting",
+    url: "https://www.reddit.com/r/softwaretesting/comments/x/protected_bug/",
+    title: "My tests stayed green because one of them protected the bug",
+  }), lanes);
+  assert.equal(got?.lane, "qa");
+});
