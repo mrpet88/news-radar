@@ -65,57 +65,39 @@
   .listing .lp b{color:var(--fg)}
 </style></head><body><div class="wrap">
   <h1>News Radar</h1>
-  <div class="sub">27 tracked · 8 new · generated 29 Dec 2026, 14:35 CET</div>
+  <div class="sub">26 tracked · 4 new · generated 30 Dec 2026, 13:53 CET</div>
   <div class="banner fresh">
     agent-reach collected 0 min ago
   </div>
-  <ul class="health"><li class="ok"><b>exa</b> <span>18 items · 8.4s</span></li><li class="ok"><b>github</b> <span>25 items · 2.8s</span></li><li class="ok"><b>rss</b> <span>128 items · 4.3s</span></li><li class="bad"><b>reddit</b> <span>r/QualityAssurance: HTTP 500 (Technical difficulties)</span></li><li class="ok"><b>news</b> <span>150 items · 1.7s</span></li><li class="ok"><b>marktplaats</b> <span>119 items · 5.5s</span></li><li class="ok"><b>translate</b> <span>10 translated · credit 3,558 / 1,000,000 used</span></li></ul>
+  <ul class="health"><li class="bad"><b>exa</b> <span>Command failed: mcporter call exa.web_search_exa query=recent blog post about flaky tests and test suite reliability at scale numResults=6 --output json --timeout 60000</span></li><li class="ok"><b>github</b> <span>25 items · 2.3s</span></li><li class="ok"><b>rss</b> <span>128 items · 4.8s</span></li><li class="bad"><b>reddit</b> <span>fetch failed</span></li><li class="ok"><b>news</b> <span>150 items · 1.4s</span></li><li class="ok"><b>marktplaats</b> <span>120 items · 3.8s</span></li><li class="ok"><b>translate</b> <span>11 translated · credit 3,558 / 1,000,000 used</span></li></ul>
   <nav class="tabs" role="tablist">
-    <button class="tab" role="tab" data-tab="radar">Radar <span>8 new</span></button>
-    <button class="tab" role="tab" data-tab="paper">Newspaper <span>46</span></button>
-    <button class="tab" role="tab" data-tab="market">Marktplaats <span>68</span></button>
+    <button class="tab" role="tab" data-tab="radar">Radar <span>4 new</span></button>
+    <button class="tab" role="tab" data-tab="paper">Newspaper <span>44</span></button>
+    <button class="tab" role="tab" data-tab="market">Marktplaats <span>67</span></button>
   </nav>
   <section class="panel" id="radar">
   <div class="filters">
     <button class="chip" data-filter="new" data-value="1">New only</button>
-    <button class="chip" data-filter="lane" data-value="qa" style="--c:#16a34a">QA / Testing <span>6</span></button><button class="chip" data-filter="lane" data-value="ai" style="--c:#7c3aed">AI / Agents <span>21</span></button><button class="chip alt" data-filter="channel" data-value="exa">exa <span>2</span></button><button class="chip alt" data-filter="channel" data-value="github">github <span>16</span></button><button class="chip alt" data-filter="channel" data-value="rss">rss <span>9</span></button>
+    <button class="chip" data-filter="lane" data-value="qa" style="--c:#16a34a">QA / Testing <span>6</span></button><button class="chip" data-filter="lane" data-value="ai" style="--c:#7c3aed">AI / Agents <span>20</span></button><button class="chip alt" data-filter="channel" data-value="github">github <span>19</span></button><button class="chip alt" data-filter="channel" data-value="rss">rss <span>7</span></button>
   </div>
   <div id="list">
     <article class="card new" data-lane="ai" data-channel="rss" data-new="1">
       <div class="top">
         <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank" rel="noopener">Anthropic removes Claude feature that silently scanned your devices</a>
+        <a class="title" href="https://twitter.com/GeorgeLubaretsi/status/2138044288638337072" target="_blank" rel="noopener">Claude Opus 5.6 silently sabotaged project over its own ethical judgments</a>
         <span class="badge">NEW</span>
       </div>
-      <div class="meta">Hacker News · 29 Dec <span class="ch">rss</span></div>
+      <div class="meta">Hacker News · 30 Dec <span class="ch">rss</span></div>
       
     </article>
-    <article class="card new" data-lane="ai" data-channel="rss" data-new="1">
+    <article class="card" data-lane="ai" data-channel="rss" data-new="0">
       <div class="top">
         <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude" target="_blank" rel="noopener">Removing a fraud prevention test from Claude</a>
-        <span class="badge">NEW</span>
+        <a class="title" href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" target="_blank" rel="noopener">Quoting Sholto Douglas, Anthropic</a>
+        
       </div>
-      <div class="meta">Hacker News · 29 Dec <span class="ch">rss</span></div>
-      
-    </article>
-    <article class="card new" data-lane="ai" data-channel="exa" data-new="1">
-      <div class="top">
-        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://dev.to/jianingfulio/shipping-a-production-streamable-http-mcp-server-with-multi-client-oauth-20-pkce-loopback-ports-4pi2" target="_blank" rel="noopener">Shipping a Production Streamable HTTP MCP Server with Multi-Client OAuth 2.0: PKCE, Loopback Ports, and Refresh Token Grace Windows - DEV Community</a>
-        <span class="badge">NEW</span>
-      </div>
-      <div class="meta">dev.to · 29 Dec <span class="ch">exa</span></div>
-      <p class="sum">This post documents the protocol design and edge-case bugs we solved while operating a production Streamable HTTP MCP server (`wenxianji-leads-mcp` v1.2.0) across local clients   Every HTTP exchange and guard below comes directly from production code. ---</p>
-    </article>
-    <article class="card new" data-lane="ai" data-channel="exa" data-new="1">
-      <div class="top">
-        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore | Artificial Intelligence</a>
-        <span class="badge">NEW</span>
-      </div>
-      <div class="meta">aws.amazon.com · 28 Dec <span class="ch">exa</span></div>
-      <p class="sum">In the 90 days ending December 1, 2026, production gateways handled about 14.2 million MCP requests, including about 994,000 tool calls.   - Reliability – AgentCore gateway recorded no system errors in that period. Client-side errors, such as expired ---</p>
+      <div class="meta">Simon Willison · 26 Dec <span class="ch">rss</span></div>
+      <p class="sum">5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you n…</p>
     </article>
     <article class="card" data-lane="ai" data-channel="rss" data-new="0">
       <div class="top">
@@ -138,15 +120,6 @@
     <article class="card" data-lane="ai" data-channel="rss" data-new="0">
       <div class="top">
         <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://simonwillison.net/2026/Dec/26/sholto-douglas/" target="_blank" rel="noopener">Quoting Sholto Douglas, Anthropic</a>
-        
-      </div>
-      <div class="meta">Simon Willison · 26 Dec <span class="ch">rss</span></div>
-      <p class="sum">5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see pic 2 ) - we are making progress, but haven't fixed the issue yet. To get the most out of it, you n…</p>
-    </article>
-    <article class="card" data-lane="ai" data-channel="rss" data-new="0">
-      <div class="top">
-        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
         <a class="title" href="https://simonwillison.net/2026/Dec/25/pelican-brass-band/" target="_blank" rel="noopener">Pelican brass band Christmas carols</a>
         
       </div>
@@ -162,23 +135,14 @@
       <div class="meta">Simon Willison · 25 Dec <span class="ch">rss</span></div>
       <p class="sum">How I build and release Datasette plugins (Datasette Advent Day 25) My full process for building and shipping a new Datasette plugin, using the datasette-plugin cookiecutter template , GitHub Actions, and a little bit of help from Claude Code. The plugin built in the video is datasette-sparklines , …</p>
     </article>
-    <article class="card" data-lane="ai" data-channel="rss" data-new="0">
+    <article class="card" data-lane="ai" data-channel="github" data-new="0">
       <div class="top">
         <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://simonwillison.net/2026/Dec/23/boris-cherny/" target="_blank" rel="noopener">Quoting Boris Cherny</a>
+        <a class="title" href="https://github.com/koala73/worldmonitor" target="_blank" rel="noopener">koala73/worldmonitor — Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</a>
         
       </div>
-      <div class="meta">Simon Willison · 23 Dec <span class="ch">rss</span></div>
-      <p class="sum">When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-…</p>
-    </article>
-    <article class="card" data-lane="ai" data-channel="rss" data-new="0">
-      <div class="top">
-        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://simonwillison.net/2026/Dec/22/datasette-export-database/" target="_blank" rel="noopener">datasette-export-database 0.3a3</a>
-        
-      </div>
-      <div class="meta">Simon Willison · 22 Dec <span class="ch">rss</span></div>
-      <p class="sum">Release: datasette-export-database 0.3a3 Fixed a bug where exporting a database with a malicious filename could trigger code execution. #8 Spotted by Claude Opus 5.6 while I was integrating this plugin into another project.</p>
+      <div class="meta">koala73 · ★ 96522 · 30 Dec <span class="ch">github</span></div>
+      <p class="sum">Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.</p>
     </article>
     <article class="card" data-lane="ai" data-channel="github" data-new="0">
       <div class="top">
@@ -186,8 +150,35 @@
         <a class="title" href="https://github.com/rawilliams486/langfuse-evals" target="_blank" rel="noopener">rawilliams486/langfuse-evals — Runs LLM evaluations, scores and experiment comparisons across prompts and datasets with Langfuse Evals.</a>
         
       </div>
-      <div class="meta">rawilliams486 · ★ 494 · 29 Dec <span class="ch">github</span></div>
+      <div class="meta">rawilliams486 · ★ 543 · 30 Dec <span class="ch">github</span></div>
       <p class="sum">Runs LLM evaluations, scores and experiment comparisons across prompts and datasets with Langfuse Evals.</p>
+    </article>
+    <article class="card new" data-lane="ai" data-channel="github" data-new="1">
+      <div class="top">
+        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
+        <a class="title" href="https://github.com/headroomlabs-ai/headroom" target="_blank" rel="noopener">headroomlabs-ai/headroom — Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy,</a>
+        <span class="badge">NEW</span>
+      </div>
+      <div class="meta">headroomlabs-ai · ★ 82794 · 30 Dec <span class="ch">github</span></div>
+      <p class="sum">Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.</p>
+    </article>
+    <article class="card" data-lane="ai" data-channel="github" data-new="0">
+      <div class="top">
+        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
+        <a class="title" href="https://github.com/GH05TCREW/pentestagent" target="_blank" rel="noopener">GH05TCREW/pentestagent — PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and penetration testing workflows.</a>
+        
+      </div>
+      <div class="meta">GH05TCREW · ★ 3447 · 30 Dec <span class="ch">github</span></div>
+      <p class="sum">PentestAgent is an AI agent framework for black-box security testing, supporting bug bounty, red-team, and penetration testing workflows.</p>
+    </article>
+    <article class="card" data-lane="ai" data-channel="github" data-new="0">
+      <div class="top">
+        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
+        <a class="title" href="https://github.com/ffroliva/gflow-cli" target="_blank" rel="noopener">ffroliva/gflow-cli — gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS C</a>
+        
+      </div>
+      <div class="meta">ffroliva · ★ 2711 · 30 Dec <span class="ch">github</span></div>
+      <p class="sum">gflow (gflow-cli) — Google Flow MCP server and CLI: Veo 3.1 and Omni video and Nano Banana images, text-to-video and image-to-video, from Claude Code, Claude Desktop, Cursor, VS Code, Codex or the terminal. Open source (MIT), on PyPI. 中文文档: README.zh-CN.md. Independent project, not affiliated with G…</p>
     </article>
     <article class="card" data-lane="ai" data-channel="github" data-new="0">
       <div class="top">
@@ -195,62 +186,8 @@
         <a class="title" href="https://github.com/omnigent-ai/omnigent" target="_blank" rel="noopener">omnigent-ai/omnigent — Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policie</a>
         
       </div>
-      <div class="meta">omnigent-ai · ★ 11973 · 29 Dec <span class="ch">github</span></div>
+      <div class="meta">omnigent-ai · ★ 11990 · 30 Dec <span class="ch">github</span></div>
       <p class="sum">Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.</p>
-    </article>
-    <article class="card" data-lane="ai" data-channel="github" data-new="0">
-      <div class="top">
-        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://github.com/Sagargupta16/awesome-mcp-servers" target="_blank" rel="noopener">Sagargupta16/awesome-mcp-servers — A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources</a>
-        
-      </div>
-      <div class="meta">Sagargupta16 · ★ 1090 · 29 Dec <span class="ch">github</span></div>
-      <p class="sum">A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources</p>
-    </article>
-    <article class="card new" data-lane="ai" data-channel="github" data-new="1">
-      <div class="top">
-        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://github.com/KyaniteLabs/kinocut" target="_blank" rel="noopener">KyaniteLabs/kinocut — Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.</a>
-        <span class="badge">NEW</span>
-      </div>
-      <div class="meta">KyaniteLabs · ★ 336 · 29 Dec <span class="ch">github</span></div>
-      <p class="sum">Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.</p>
-    </article>
-    <article class="card new" data-lane="qa" data-channel="github" data-new="1">
-      <div class="top">
-        <span class="lane" style="--c:#16a34a">QA / Testing</span>
-        <a class="title" href="https://github.com/pact-foundation/pact-go" target="_blank" rel="noopener">pact-foundation/pact-go — Golang version of Pact. Pact is a contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems.</a>
-        <span class="badge">NEW</span>
-      </div>
-      <div class="meta">pact-foundation · ★ 963 · 29 Dec <span class="ch">github</span></div>
-      <p class="sum">Golang version of Pact. Pact is a contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems.</p>
-    </article>
-    <article class="card new" data-lane="ai" data-channel="github" data-new="1">
-      <div class="top">
-        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://github.com/huggingface/hf-mcp-server" target="_blank" rel="noopener">huggingface/hf-mcp-server — Hugging Face MCP Server</a>
-        <span class="badge">NEW</span>
-      </div>
-      <div class="meta">huggingface · ★ 334 · 28 Dec <span class="ch">github</span></div>
-      
-    </article>
-    <article class="card" data-lane="qa" data-channel="github" data-new="0">
-      <div class="top">
-        <span class="lane" style="--c:#16a34a">QA / Testing</span>
-        <a class="title" href="https://github.com/datacontract/datacontract-cli" target="_blank" rel="noopener">datacontract/datacontract-cli — Open-source data contract testing for Snowflake, Databricks, BigQuery, Kafka &amp; 15 more. Built on the Open Data Contract Standard (ODCS). MIT.</a>
-        
-      </div>
-      <div class="meta">datacontract · ★ 1147 · 28 Dec <span class="ch">github</span></div>
-      <p class="sum">Open-source data contract testing for Snowflake, Databricks, BigQuery, Kafka &amp; 15 more. Built on the Open Data Contract Standard (ODCS). MIT.</p>
-    </article>
-    <article class="card" data-lane="ai" data-channel="github" data-new="0">
-      <div class="top">
-        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://github.com/espressif/esp-claw" target="_blank" rel="noopener">espressif/esp-claw — ESP-Claw, a &quot;Chat Coding&quot; AI agent framework for IoT devices</a>
-        
-      </div>
-      <div class="meta">espressif · ★ 2481 · 28 Dec <span class="ch">github</span></div>
-      <p class="sum">ESP-Claw, a &quot;Chat Coding&quot; AI agent framework for IoT devices</p>
     </article>
     <article class="card" data-lane="ai" data-channel="github" data-new="0">
       <div class="top">
@@ -258,17 +195,71 @@
         <a class="title" href="https://github.com/cynative/cynative" target="_blank" rel="noopener">cynative/cynative — Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub &amp; GitLab: AI-powered security review, findings triage, detection and response.</a>
         
       </div>
-      <div class="meta">cynative · ★ 243 · 27 Dec <span class="ch">github</span></div>
+      <div class="meta">cynative · ★ 244 · 30 Dec <span class="ch">github</span></div>
       <p class="sum">Open-source AI agent framework for security engineering across AWS, GCP, Azure, Kubernetes, GitHub &amp; GitLab: AI-powered security review, findings triage, detection and response.</p>
+    </article>
+    <article class="card" data-lane="ai" data-channel="github" data-new="0">
+      <div class="top">
+        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
+        <a class="title" href="https://github.com/open-compass/opencompass" target="_blank" rel="noopener">open-compass/opencompass — OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledg</a>
+        
+      </div>
+      <div class="meta">open-compass · ★ 7734 · 30 Dec <span class="ch">github</span></div>
+      <p class="sum">OpenCompass is an LLM evaluation platform, supporting a wide range of models from OpenAI, Anthropic, Gemini, Qwen, GLM, DeepSeek, etc, across 100+ datasets covering knowledge, reasoning, coding, science, language, long-context, and safety.</p>
+    </article>
+    <article class="card" data-lane="qa" data-channel="github" data-new="0">
+      <div class="top">
+        <span class="lane" style="--c:#16a34a">QA / Testing</span>
+        <a class="title" href="https://github.com/datacontract/datacontract-cli" target="_blank" rel="noopener">datacontract/datacontract-cli — Open-source data contract testing for Snowflake, Databricks, BigQuery, Kafka &amp; 15 more. Built on the Open Data Contract Standard (ODCS). MIT.</a>
+        
+      </div>
+      <div class="meta">datacontract · ★ 1148 · 29 Dec <span class="ch">github</span></div>
+      <p class="sum">Open-source data contract testing for Snowflake, Databricks, BigQuery, Kafka &amp; 15 more. Built on the Open Data Contract Standard (ODCS). MIT.</p>
+    </article>
+    <article class="card" data-lane="ai" data-channel="github" data-new="0">
+      <div class="top">
+        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
+        <a class="title" href="https://github.com/modelstudioai/cli" target="_blank" rel="noopener">modelstudioai/cli — Official Model Studio CLI（阿里云百炼 CLI）built for AI Agent frameworks, exposing models, search, multimodal, and workflow capabilities as structured tool calls.</a>
+        
+      </div>
+      <div class="meta">modelstudioai · ★ 393 · 29 Dec <span class="ch">github</span></div>
+      <p class="sum">Official Model Studio CLI（阿里云百炼 CLI）built for AI Agent frameworks, exposing models, search, multimodal, and workflow capabilities as structured tool calls.</p>
+    </article>
+    <article class="card" data-lane="qa" data-channel="github" data-new="0">
+      <div class="top">
+        <span class="lane" style="--c:#16a34a">QA / Testing</span>
+        <a class="title" href="https://github.com/pact-foundation/pact-go" target="_blank" rel="noopener">pact-foundation/pact-go — Golang version of Pact. Pact is a contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems.</a>
+        
+      </div>
+      <div class="meta">pact-foundation · ★ 963 · 29 Dec <span class="ch">github</span></div>
+      <p class="sum">Golang version of Pact. Pact is a contract testing framework for HTTP APIs and non-HTTP asynchronous messaging systems.</p>
     </article>
     <article class="card new" data-lane="ai" data-channel="github" data-new="1">
       <div class="top">
         <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://github.com/uwaserver/uwas" target="_blank" rel="noopener">uwaserver/uwas — Unified Web Application Server — Apache+Nginx+Varnish+Caddy in a single Go binary. Auto HTTPS, built-in caching, PHP/FastCGI, reverse proxy, load balancing, WAF, web dashboard, and MC</a>
+        <a class="title" href="https://github.com/bborn/lewsnetter" target="_blank" rel="noopener">bborn/lewsnetter — Open-source email marketing your AI agent can run. Newsletters and sequences through your own Amazon SES, with an MCP server. Rails.</a>
         <span class="badge">NEW</span>
       </div>
-      <div class="meta">uwaserver · ★ 147 · 28 Dec <span class="ch">github</span></div>
-      <p class="sum">Unified Web Application Server — Apache+Nginx+Varnish+Caddy in a single Go binary. Auto HTTPS, built-in caching, PHP/FastCGI, reverse proxy, load balancing, WAF, web dashboard, and MCP server.</p>
+      <div class="meta">bborn · ★ 331 · 28 Dec <span class="ch">github</span></div>
+      <p class="sum">Open-source email marketing your AI agent can run. Newsletters and sequences through your own Amazon SES, with an MCP server. Rails.</p>
+    </article>
+    <article class="card" data-lane="ai" data-channel="github" data-new="0">
+      <div class="top">
+        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
+        <a class="title" href="https://github.com/aloth/awesome-ai-agents" target="_blank" rel="noopener">aloth/awesome-ai-agents — A curated list of AI agent frameworks, tools, platforms, research papers, and resources</a>
+        
+      </div>
+      <div class="meta">aloth · ★ 131 · 28 Dec <span class="ch">github</span></div>
+      <p class="sum">A curated list of AI agent frameworks, tools, platforms, research papers, and resources</p>
+    </article>
+    <article class="card new" data-lane="ai" data-channel="rss" data-new="1">
+      <div class="top">
+        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
+        <a class="title" href="https://simonwillison.net/2026/Dec/30/jarvis/" target="_blank" rel="noopener">Jarvis</a>
+        <span class="badge">NEW</span>
+      </div>
+      <div class="meta">Simon Willison · 30 Dec <span class="ch">rss</span></div>
+      <p class="sum">Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models and sends to the printer , is the most Tony Stark Jarvis experience I've ever had. Tags: generative-ai , openai , 3d-printing , ai , llms</p>
     </article>
     <article class="card" data-lane="ai" data-channel="github" data-new="0">
       <div class="top">
@@ -288,14 +279,14 @@
       <div class="meta">pact-foundation · ★ 692 · 25 Dec <span class="ch">github</span></div>
       <p class="sum">Python version of Pact. Enables consumer driven contract testing, providing a mock service and DSL for the consumer project, and interaction playback and verification for the service provider project.</p>
     </article>
-    <article class="card" data-lane="qa" data-channel="github" data-new="0">
+    <article class="card" data-lane="ai" data-channel="github" data-new="0">
       <div class="top">
-        <span class="lane" style="--c:#16a34a">QA / Testing</span>
-        <a class="title" href="https://github.com/pact-foundation/pact-jvm" target="_blank" rel="noopener">pact-foundation/pact-jvm — JVM version of Pact. Enables consumer driven contract testing, providing a mock service and DSL for the consumer project, and interaction playback and verification for the s</a>
+        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
+        <a class="title" href="https://github.com/LukmanDelgado/promptfoo" target="_blank" rel="noopener">LukmanDelgado/promptfoo — Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.</a>
         
       </div>
-      <div class="meta">pact-foundation · ★ 1147 · 23 Dec <span class="ch">github</span></div>
-      <p class="sum">JVM version of Pact. Enables consumer driven contract testing, providing a mock service and DSL for the consumer project, and interaction playback and verification for the service provider project.</p>
+      <div class="meta">LukmanDelgado · ★ 539 · 30 Dec <span class="ch">github</span></div>
+      <p class="sum">Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.</p>
     </article>
     <article class="card" data-lane="qa" data-channel="github" data-new="0">
       <div class="top">
@@ -303,17 +294,17 @@
         <a class="title" href="https://github.com/maester365/maester" target="_blank" rel="noopener">maester365/maester — Maester is a test automation framework to help you stay in control of your Microsoft security configuration.</a>
         
       </div>
-      <div class="meta">maester365 · ★ 1273 · 29 Dec <span class="ch">github</span></div>
+      <div class="meta">maester365 · ★ 1274 · 30 Dec <span class="ch">github</span></div>
       <p class="sum">Maester is a test automation framework to help you stay in control of your Microsoft security configuration.</p>
     </article>
-    <article class="card" data-lane="ai" data-channel="github" data-new="0">
+    <article class="card" data-lane="qa" data-channel="github" data-new="0">
       <div class="top">
-        <span class="lane" style="--c:#7c3aed">AI / Agents</span>
-        <a class="title" href="https://github.com/LukmanDelgado/promptfoo" target="_blank" rel="noopener">LukmanDelgado/promptfoo — Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.</a>
+        <span class="lane" style="--c:#16a34a">QA / Testing</span>
+        <a class="title" href="https://github.com/reqnroll/Reqnroll" target="_blank" rel="noopener">reqnroll/Reqnroll — Open-source Cucumber-style BDD test automation framework for .NET.</a>
         
       </div>
-      <div class="meta">LukmanDelgado · ★ 489 · 29 Dec <span class="ch">github</span></div>
-      <p class="sum">Promptfoo; LLM evaluation and red-teaming CLI; test suites, assertion scoring, side-by-side model comparison, vulnerability scans. Developers and AI safety teams.</p>
+      <div class="meta">reqnroll · ★ 804 · 30 Dec <span class="ch">github</span></div>
+      <p class="sum">Open-source Cucumber-style BDD test automation framework for .NET.</p>
     </article>
     <article class="card" data-lane="qa" data-channel="github" data-new="0">
       <div class="top">
@@ -329,355 +320,375 @@
     <h2 class="sec" style="--c:#ea580c">Netherlands</h2>
     
     <article class="card row new">
-      <a class="title" href="https://nos.nl/l/2645747" target="_blank" rel="noopener">Pump Clinic hostage-takers to remain in custody for longer; also suspected of making threats</a>
-      <div class="orig">Gijzelnemers Pompekliniek langer vast, ook verdacht van bedreiging</div>
-      <div class="meta">NOS · Tue 14:28 <span class="badge">NEW</span></div>
+      <a class="title" href="https://www.nu.nl/binnenland/6421346/man-wil-in-utrecht-inrijden-op-drie-agenten-en-verwondt-later-agent-bij-aanhouding.html" target="_blank" rel="noopener">Man attempts to drive into three police officers in Utrecht and later injures an officer during his arrest</a>
+      <div class="orig">Man wil in Utrecht inrijden op drie agenten en verwondt later agent bij aanhouding</div>
+      <div class="meta">NU.nl · Wed 13:47 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.nu.nl/dieren/6421250/paus-leo-xiv-verwelkomt-puppy-max-in-pauselijk-paleis.html" target="_blank" rel="noopener">Pope Leo XIV welcomes puppy Max to the papal palace</a>
-      <div class="orig">Paus Leo XIV verwelkomt puppy Max in pauselijk paleis</div>
-      <div class="meta">NU.nl · Tue 14:10 <span class="badge">NEW</span></div>
+      <a class="title" href="https://nos.nl/l/2645869" target="_blank" rel="noopener">Nazi marching song played on Christmas tram in Gdańsk; staff sacked</a>
+      <div class="orig">Nazi-marslied klinkt uit kersttram in Gdansk, medewerkers ontslagen</div>
+      <div class="meta">NOS · Wed 13:19 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://nos.nl/l/2645746" target="_blank" rel="noopener">No criminal investigation into arms manufacturer Destinus</a>
-      <div class="orig">Geen strafrechtelijk onderzoek naar wapenfabrikant Destinus</div>
-      <div class="meta">NOS · Tue 14:07 <span class="badge">NEW</span></div>
+      <a class="title" href="https://www.nu.nl/binnenland/6421345/voor-het-eerst-sinds-augustus-geen-asielzoekers-in-noodnachtopvang.html" target="_blank" rel="noopener">No asylum seekers in emergency night shelters for the first time since August</a>
+      <div class="orig">Voor het eerst sinds augustus geen asielzoekers in noodnachtopvang</div>
+      <div class="meta">NU.nl · Wed 13:28 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.nu.nl/economie/6420884/zorgverzekeraars-schrappen-condooms-en-slaapcursussen-maar-strooien-met-extraatjes.html" target="_blank" rel="noopener">Health insurers are cutting condoms and sleep courses from their cover, but are handing out perks left, right and centre</a>
-      <div class="orig">Zorgverzekeraars schrappen condooms en slaapcursussen, maar strooien met extraatjes</div>
-      <div class="meta">NU.nl · Tue 13:19 <span class="badge">NEW</span></div>
+      <a class="title" href="https://nos.nl/l/2645868" target="_blank" rel="noopener">From today, Europe is taking action against deforestation: no trees for chocolate</a>
+      <div class="orig">Europa treedt vanaf vandaag op tegen ontbossing: geen bomen om voor chocola</div>
+      <div class="meta">NOS · Wed 13:00 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://nos.nl/l/2645737" target="_blank" rel="noopener">'Suspect did not shoot prison officer dead on the NDSM quay in the heat of the moment'</a>
-      <div class="orig">'Verdachte schoot cipier niet in opwelling dood op NDSM-kade'</div>
-      <div class="meta">NOS · Tue 13:07 <span class="badge">NEW</span></div>
+      <a class="title" href="https://www.nu.nl/binnenland/6421357/steekwapen-gevonden-en-nieuwe-aanhoudingen-na-dood-van-man-in-poortugaal.html" target="_blank" rel="noopener">Stabbing weapon found and further arrests following the death of a man in Poortugaal</a>
+      <div class="orig">Steekwapen gevonden en nieuwe aanhoudingen na dood van man in Poortugaal</div>
+      <div class="meta">NU.nl · Wed 13:27 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.nu.nl/schaatsen/6421219/femke-kok-krijgt-alsnog-ticket-voor-ek-sprint-na-diskwalificatie-op-nk.html" target="_blank" rel="noopener">Femke Kok krijgt alsnog ticket voor EK sprint na diskwalificatie op NK</a>
+      <a class="title" href="https://nos.nl/l/2645866" target="_blank" rel="noopener">Justitie in Emiraten klaagt copiloot Flydubai aan voor kaping en terreur</a>
       
-      <div class="meta">NU.nl · Tue 13:13 <span class="badge">NEW</span></div>
+      <div class="meta">NOS · Wed 12:36 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://nos.nl/l/2645735" target="_blank" rel="noopener">Zand- en grindwinning langs Maas stopt na 20 jaar: 'Limburg stukje veiliger gemaakt'</a>
+      <a class="title" href="https://www.nu.nl/formule-1/6421356/verstappen-ook-door-collegas-verkozen-tot-beste-coureur-van-2026.html" target="_blank" rel="noopener">Verstappen ook door collega's verkozen tot beste coureur van 2026</a>
       
-      <div class="meta">NOS · Tue 12:53 <span class="badge">NEW</span></div>
+      <div class="meta">NU.nl · Wed 13:25 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.nu.nl/economie/6421251/dnb-volgt-storingen-nauwlettend-en-adviseert-om-contant-geld-in-huis-te-hebben.html" target="_blank" rel="noopener">DNB volgt storingen nauwlettend en adviseert om contant geld in huis te hebben</a>
+      <a class="title" href="https://nos.nl/l/2645860" target="_blank" rel="noopener">Tiener aangehouden voor reeks fatbike-aanrandingen in Haarlem</a>
       
-      <div class="meta">NU.nl · Tue 12:40 <span class="badge">NEW</span></div>
+      <div class="meta">NOS · Wed 12:04 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://nos.nl/l/2645732" target="_blank" rel="noopener">Chauffeur die van viaduct Rotterdam reed, was onwel geworden</a>
+      <a class="title" href="https://www.nu.nl/economie/6421353/hackers-kopieren-gegevens-van-efteling-bezoekers-bij-data-incident.html" target="_blank" rel="noopener">Hackers kopiëren gegevens van Efteling-bezoekers bij data-incident</a>
       
-      <div class="meta">NOS · Tue 12:20 <span class="badge">NEW</span></div>
+      <div class="meta">NU.nl · Wed 13:10 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.nu.nl/sport-overig/6421249/chinese-trailrunner-vergeet-oplaadkabel-en-moet-zege-op-100-kilometer-inleveren.html" target="_blank" rel="noopener">Chinese trailrunner vergeet oplaadkabel en moet zege op 100 kilometer inleveren</a>
+      <a class="title" href="https://nos.nl/l/2645856" target="_blank" rel="noopener">Uitstel voor grootschalige CO2-opslag onder de Noordzee</a>
       
-      <div class="meta">NU.nl · Tue 12:27 <span class="badge">NEW</span></div>
+      <div class="meta">NOS · Wed 11:44 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://nos.nl/l/2645731" target="_blank" rel="noopener">Al meer dan de helft van de vuurwerkverkopers vraagt nadeelcompensatie aan</a>
+      <a class="title" href="https://www.nu.nl/binnenland/6421351/almelo-teruggefloten-na-ai-advies-om-man-in-bijstand-slechts-een-mes-te-geven.html" target="_blank" rel="noopener">Almelo teruggefloten na AI-advies om man in bijstand slechts één mes te geven</a>
       
-      <div class="meta">NOS · Tue 12:17 <span class="badge">NEW</span></div>
+      <div class="meta">NU.nl · Wed 12:53 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.nu.nl/binnenland/6421247/man-die-cipier-doodschoot-op-vol-terras-belde-zelf-112-is-uit-de-hand-gelopen.html" target="_blank" rel="noopener">Man die cipier doodschoot op vol terras belde zelf 112: 'Is uit de hand gelopen'</a>
+      <a class="title" href="https://nos.nl/l/2645855" target="_blank" rel="noopener">Doelman Braziliaanse club Santos vermist na bootongeluk, zoontje omgekomen</a>
       
-      <div class="meta">NU.nl · Tue 12:23 <span class="badge">NEW</span></div>
+      <div class="meta">NOS · Wed 11:31 <span class="badge">NEW</span></div>
     </article>
     <h2 class="sec" style="--c:#0891b2">World</h2>
     
     <article class="card row new">
-      <a class="title" href="https://www.theguardian.com/world/2026/dec/29/misinformation-online-us-attack-cuba" target="_blank" rel="noopener">Misinformation quickly circulates online in hours after US attack on Cuba</a>
+      <a class="title" href="https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates" target="_blank" rel="noopener">Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates</a>
       
-      <div class="meta">The Guardian · Tue 14:00 <span class="badge">NEW</span></div>
+      <div class="meta">The Guardian · Wed 13:12 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict</a>
+      <a class="title" href="https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Six dead during US East Coast storm as West Coast braces for own disruption</a>
       
-      <div class="meta">BBC · Tue 12:22 <span class="badge">NEW</span></div>
+      <div class="meta">BBC · Wed 13:01 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.theguardian.com/world/2026/dec/29/whats-next-trump-airstrikes-cuba" target="_blank" rel="noopener">Experts and officials question what’s next after Trump’s strikes on Cuba</a>
+      <a class="title" href="https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert" target="_blank" rel="noopener">Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say</a>
       
-      <div class="meta">The Guardian · Tue 14:00 <span class="badge">NEW</span></div>
+      <div class="meta">The Guardian · Wed 09:00 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.bbc.co.uk/news/articles/cq7778nxlre4o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Pope welcomes Chow Chow puppy Max to Vatican</a>
+      <a class="title" href="https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage</a>
       
-      <div class="meta">BBC · Tue 12:19 <span class="badge">NEW</span></div>
+      <div class="meta">BBC · Wed 12:56 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband" target="_blank" rel="noopener">Andy Burnham says UK cannot support US strikes against Cuba</a>
+      <a class="title" href="https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump" target="_blank" rel="noopener">US isolated as UN security council members condemn attack on Cuba</a>
       
-      <div class="meta">The Guardian · Tue 13:12 <span class="badge">NEW</span></div>
+      <div class="meta">The Guardian · Wed 07:05 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Ukrainian pilot among four killed in plane crash near Nigerian airport</a>
+      <a class="title" href="https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Corsican crime figure shot dead in French Riviera</a>
       
-      <div class="meta">BBC · Tue 10:13 <span class="badge">NEW</span></div>
+      <div class="meta">BBC · Wed 12:50 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.theguardian.com/us-news/2026/dec/29/first-thing-cuba-says-nobody-here-surrenders-as-trump-threatens-further-attacks" target="_blank" rel="noopener">First Thing: Cuba says ‘nobody here surrenders’ as Trump threatens further attacks</a>
+      <a class="title" href="https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks" target="_blank" rel="noopener">Dune: Part Three gets China release despite row over Dalai Lama remarks</a>
       
-      <div class="meta">The Guardian · Tue 12:09 <span class="badge">NEW</span></div>
+      <div class="meta">The Guardian · Wed 06:40 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Democrats push war powers measure after Trump's strikes on Cuba</a>
+      <a class="title" href="https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Resident investigated after eight killed in German building collapse</a>
       
-      <div class="meta">BBC · Tue 02:41 <span class="badge">NEW</span></div>
+      <div class="meta">BBC · Wed 12:30 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war" target="_blank" rel="noopener">Cuba shows war is lame duck Trump’s hallmark – despite what US voters want</a>
+      <a class="title" href="https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea" target="_blank" rel="noopener">China nearing completion of new military runway in disputed South China Sea</a>
       
-      <div class="meta">The Guardian · Tue 11:00 <span class="badge">NEW</span></div>
+      <div class="meta">The Guardian · Wed 05:00 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Hasina's foiled homecoming tests India's gamble on Bangladesh</a>
+      <a class="title" href="https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Russia and Ukraine carry out deadly strikes ahead of new year ceasefire</a>
       
-      <div class="meta">BBC · Tue 01:02 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row">
-      <a class="title" href="https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism" target="_blank" rel="noopener">‘It never ended’: former imperial powers accused of perpetuating colonialism</a>
-      
-      <div class="meta">The Guardian · Mon 14:00</div>
+      <div class="meta">BBC · Wed 12:29 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Putin admits Russian cruise missile entered Finnish airspace</a>
+      <a class="title" href="https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk" target="_blank" rel="noopener">Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system</a>
       
-      <div class="meta">BBC · Mon 21:03 <span class="badge">NEW</span></div>
+      <div class="meta">The Guardian · Tue 22:03 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Google says cutting-edge AI code stolen in Christmas hack</a>
+      
+      <div class="meta">BBC · Wed 11:47 <span class="badge">NEW</span></div>
     </article>
     <h2 class="sec" style="--c:#7c3aed">Tech &amp; science</h2>
     
     <article class="card row new">
-      <a class="title" href="https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/" target="_blank" rel="noopener">A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.</a>
+      <a class="title" href="https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/" target="_blank" rel="noopener">Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.</a>
       
-      <div class="meta">Ars Technica · Tue 14:00 <span class="badge">NEW</span></div>
+      <div class="meta">Ars Technica · Wed 13:00 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.nu.nl/klimaat/6420702/opwarming-van-de-aarde-heeft-steeds-meer-invloed-op-extreem-weer.html" target="_blank" rel="noopener">Global warming is having an ever-greater impact on extreme weather</a>
-      <div class="orig">Opwarming van de aarde heeft steeds meer invloed op extreem weer</div>
+      <a class="title" href="https://nos.nl/l/2645833" target="_blank" rel="noopener">Savings accounts at NIBC and transfers via Ayvens are once again inaccessible</a>
+      <div class="orig">Spaarrekeningen bij NIBC en overboekingen bij Ayvens toch weer ontoegankelijk</div>
+      <div class="meta">NOS Tech · Wed 09:28 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://www.nu.nl/klimaat/6420702/klimaatverandering-had-dit-jaar-meer-invloed-op-het-weer-dan-el-nino.html" target="_blank" rel="noopener">Climate change had a greater impact on the weather this year than El Niño</a>
+      <div class="orig">Klimaatverandering had dit jaar meer invloed op het weer dan El Niño</div>
       <div class="meta">NU.nl Wetenschap · Tue 06:01 <span class="badge">NEW</span></div>
     </article>
     <article class="card row new">
+      <a class="title" href="https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/" target="_blank" rel="noopener">Politics overrules personal experience: partisanship and antidepressants</a>
+      
+      <div class="meta">Ars Technica · Tue 21:41 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://nos.nl/l/2645805" target="_blank" rel="noopener">Hacker breaks into Google and steals the source code for two AI models</a>
+      <div class="orig">Hacker breekt in bij Google en steelt softwarecode van twee AI-modellen</div>
+      <div class="meta">NOS Tech · Tue 22:40 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/" target="_blank" rel="noopener">Eggs survive 13-meter drop thanks to sponge soaked in hydrogel</a>
+      
+      <div class="meta">Ars Technica · Tue 19:10 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row">
+      <a class="title" href="https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/" target="_blank" rel="noopener">A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.</a>
+      
+      <div class="meta">Ars Technica · Tue 14:00</div>
+    </article>
+    <article class="card row">
       <a class="title" href="https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/" target="_blank" rel="noopener">Film Technica: Our top picks for the best films of 2026</a>
       
-      <div class="meta">Ars Technica · Tue 13:00 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/" target="_blank" rel="noopener">Trump's attempts to prop up coal aren't working</a>
-      
-      <div class="meta">Ars Technica · Mon 22:06 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/" target="_blank" rel="noopener">Scientists turned fish cells into lasers</a>
-      
-      <div class="meta">Ars Technica · Mon 20:35 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/" target="_blank" rel="noopener">Why zombie-ant corpses linger longer</a>
-      
-      <div class="meta">Ars Technica · Mon 18:05 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/" target="_blank" rel="noopener">Big scientific publisher down for five days due to cybersecurity incident</a>
-      
-      <div class="meta">Ars Technica · Mon 16:13 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row">
-      <a class="title" href="https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/" target="_blank" rel="noopener">Pigeons in mo-cap gear show how attention spreads predator alerts</a>
-      
-      <div class="meta">Ars Technica · Mon 15:00</div>
-    </article>
-    <article class="card row">
-      <a class="title" href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/" target="_blank" rel="noopener">2026 was the year that AI changed security forever</a>
-      
-      <div class="meta">Ars Technica · Mon 14:00</div>
-    </article>
-    <article class="card row">
-      <a class="title" href="https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/" target="_blank" rel="noopener">TV Technica: Our picks for best 2026 shows</a>
-      
-      <div class="meta">Ars Technica · Mon 13:00</div>
+      <div class="meta">Ars Technica · Tue 13:00</div>
     </article>
     <h2 class="sec" style="--c:#ca8a04">Economy &amp; money</h2>
     
     <article class="card row new">
+      <a class="title" href="https://www.nu.nl/economie/6421353/hackers-kopieren-gegevens-van-efteling-bezoekers-bij-data-incident.html" target="_blank" rel="noopener">Hackers copy data from Efteling visitors in a data breach</a>
+      <div class="orig">Hackers kopiëren gegevens van Efteling-bezoekers bij data-incident</div>
+      <div class="meta">NU.nl Economie · Wed 13:10 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Google says cutting-edge AI code stolen in Christmas hack</a>
+      
+      <div class="meta">BBC Business · Wed 11:47 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://nos.nl/l/2645856" target="_blank" rel="noopener">Delay for large-scale CO₂ storage beneath the North Sea</a>
+      <div class="orig">Uitstel voor grootschalige CO2-opslag onder de Noordzee</div>
+      <div class="meta">NOS Economie · Wed 11:44 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://www.nu.nl/economie/6421350/bng-bank-nog-steeds-onbereikbaar-door-cyberincident.html" target="_blank" rel="noopener">BNG Bank still unavailable due to a cyber incident</a>
+      <div class="orig">BNG Bank nog steeds onbereikbaar door cyberincident</div>
+      <div class="meta">NU.nl Economie · Wed 12:48 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">India's biggest corporate feuds that went public in 2026</a>
+      
+      <div class="meta">BBC Business · Wed 02:40 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://nos.nl/l/2645833" target="_blank" rel="noopener">Spaarrekeningen bij NIBC en overboekingen bij Ayvens toch weer ontoegankelijk</a>
+      
+      <div class="meta">NOS Economie · Wed 09:28 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://www.nu.nl/klimaat/6421339/kabinet-kan-verder-met-co2-opslag-extra-onderzoek-naar-gevolgen-natuur.html" target="_blank" rel="noopener">Kabinet kan verder met CO2-opslag, extra onderzoek naar gevolgen natuur</a>
+      
+      <div class="meta">NU.nl Economie · Wed 11:09 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://www.bbc.co.uk/news/articles/cw300l7240gdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">The end of the world? Why some experts are worried - and others aren't</a>
+      
+      <div class="meta">BBC Business · Wed 02:03 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://nos.nl/l/2645821" target="_blank" rel="noopener">AI rukt op: bankmedewerker wil niet meer zonder, datavisualist bezorgd over 2027</a>
+      
+      <div class="meta">NOS Economie · Wed 07:09 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row new">
+      <a class="title" href="https://www.nu.nl/economie/6421338/asml-haalt-zuid-koreaanse-miljardenbestelling-binnen.html" target="_blank" rel="noopener">ASML haalt Zuid-Koreaanse miljardenbestelling binnen</a>
+      
+      <div class="meta">NU.nl Economie · Wed 11:03 <span class="badge">NEW</span></div>
+    </article>
+    <article class="card row">
       <a class="title" href="https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Discount retailer Poundstretcher on brink of administration</a>
       
-      <div class="meta">BBC Business · Tue 14:21 <span class="badge">NEW</span></div>
+      <div class="meta">BBC Business · Tue 17:18</div>
     </article>
     <article class="card row new">
-      <a class="title" href="https://www.nu.nl/economie/6421257/destinus-hoeft-niet-te-vrezen-voor-vervolging-voor-rol-in-oekraineoorlog.html" target="_blank" rel="noopener">Destinus need not fear prosecution for his role in the war in Ukraine</a>
-      <div class="orig">Destinus hoeft niet te vrezen voor vervolging voor rol in Oekraïneoorlog</div>
-      <div class="meta">NU.nl Economie · Tue 13:38 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://nos.nl/l/2645731" target="_blank" rel="noopener">More than half of fireworks retailers have already applied for compensation for losses</a>
-      <div class="orig">Al meer dan de helft van de vuurwerkverkopers vraagt nadeelcompensatie aan</div>
-      <div class="meta">NOS Economie · Tue 12:17 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row">
-      <a class="title" href="https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">'I'm not a size 10!' - Your rights to return Christmas presents</a>
+      <a class="title" href="https://nos.nl/l/2645777" target="_blank" rel="noopener">Storing bij drie banken raakt spaarders en gemeenten: vier vragen en antwoorden</a>
       
-      <div class="meta">BBC Business · Mon 10:25</div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://www.nu.nl/economie/6420884/zorgverzekeraars-schrappen-condooms-en-slaapcursussen-maar-strooien-met-extraatjes.html" target="_blank" rel="noopener">Health insurers are cutting condoms and sleep courses from their cover, but are handing out perks left, right and centre</a>
-      <div class="orig">Zorgverzekeraars schrappen condooms en slaapcursussen, maar strooien met extraatjes</div>
-      <div class="meta">NU.nl Economie · Tue 13:19 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://nos.nl/l/2645693" target="_blank" rel="noopener">Three banks are facing problems; ‘increased cyber activity’ at Ayvens and NIBC</a>
-      <div class="orig">Drie banken kampen met problemen, 'verhoogde cyberactiviteit' bij Ayvens en NIBC</div>
-      <div class="meta">NOS Economie · Tue 00:37 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row">
-      <a class="title" href="https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Trump says he will not sign bill that puts tight limits on AI chip exports</a>
-      
-      <div class="meta">BBC Business · Mon 09:29</div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://www.nu.nl/economie/6421251/dnb-volgt-storingen-nauwlettend-en-adviseert-om-contant-geld-in-huis-te-hebben.html" target="_blank" rel="noopener">DNB volgt storingen nauwlettend en adviseert om contant geld in huis te hebben</a>
-      
-      <div class="meta">NU.nl Economie · Tue 12:40 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://nos.nl/l/2645640" target="_blank" rel="noopener">Zonnepanelen worden minder aantrekkelijk, maar je kunt nog altijd geld verdienen</a>
-      
-      <div class="meta">NOS Economie · Mon 16:07 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener">Singapore becomes first country to charge Megaspeed in Nvidia chip scandal</a>
-      
-      <div class="meta">BBC Business · Mon 04:37 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row new">
-      <a class="title" href="https://www.nu.nl/economie/6421238/gemeenten-kunnen-uitkeringen-niet-uitbetalen-door-cyberincident-bij-bng-bank.html" target="_blank" rel="noopener">Gemeenten kunnen uitkeringen niet uitbetalen door cyberincident bij BNG Bank</a>
-      
-      <div class="meta">NU.nl Economie · Tue 11:36 <span class="badge">NEW</span></div>
-    </article>
-    <article class="card row">
-      <a class="title" href="https://nos.nl/l/2645579" target="_blank" rel="noopener">Singapore is prosecuting five people and seven companies, including Megaspeed, for chip smuggling</a>
-      <div class="orig">Singapore klaagt 5 mensen en 7 bedrijven, zoals Megaspeed, aan om chipsmokkel</div>
-      <div class="meta">NOS Economie · Mon 08:12</div>
+      <div class="meta">NOS Economie · Tue 17:50 <span class="badge">NEW</span></div>
     </article></section>
   <section class="panel" id="market" hidden>
     <h2 class="sec" style="--c:#2563eb">Cars</h2>
     <div class="grid">
-      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/daihatsu/m2482095172-daihatsu-cuore-1-0-5d-2008-zwart" target="_blank" rel="noopener">
+      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/renault/m2482353868-renault-twingo-1-2-16v-2013-wit" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9ad586e5-3c78-4547-a0e6-83daf2ea4e0c?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Renault Twingo 1.2 16V 2013 Wit</div>
+        <div class="lp"><b>bid from €4.150</b> · Asten <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/peugeot/m2482296668-peugeot-206-1-4-automaat-nieuwe-apk" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/21f80766-7446-41bc-894a-7f4d55a641ae?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Peugeot 206 | 1.4 AUTOMAAT | NIEUWE APK</div>
+        <div class="lp"><b>€2.495</b> · Vlaardingen <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/mitsubishi/m2482274254-mitsubishi-outlander-2-4-mpi-125kw-2008-grijs" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1fe2d6c2-c578-4267-bcae-a16c1cd1a765?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Mitsubishi Outlander 2.4 MPI 125KW 2008 Grijs</div>
+        <div class="lp"><b>bid from €1.350</b> · 's-Hertogenbosch <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/volkswagen/m2482228013-volkswagen-polo-1-2-tdi-55kw-bm-2010-blauw" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f13de2c5-cf25-4e03-adde-93ca9712d297?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Volkswagen Polo 1.2 TDI 55KW BM 2010 Blauw</div>
+        <div class="lp"><b>bid from €1.650</b> · Sneek <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/renault/m2482226650-renault-megane-gt-2-0-16v-turbo-120kw-e4-2007-blauw" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f7d4f21c-df47-4e63-af92-5e7a880d428d?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Renault Mégane GT 2.0 16V Turbo 120KW E4 2007 Blauw</div>
+        <div class="lp"><b>€2.500</b> · Zaandam <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/hyundai/m2482188135-hyundai-i40-1-6-gdi-stationwagon-2012-geel" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9bbd63b6-b963-4ff2-b66b-0e2c9a7ee3a9?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Hyundai i40 1.6 GDI Stationwagon 2012 Geel</div>
+        <div class="lp"><b>bid from €1.900</b> · Moordrecht <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/citroen/m2482148329-citroen-xsara-picasso" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1e89493a-a47d-4a7e-a392-a357d4f9013c?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Citroen Xsara Picasso</div>
+        <div class="lp"><b>bid from €400</b> · Rotterdam <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/fiat/m2482134490-fiat-500-1-2-aut-51kw-2010-zwart" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f5bc46bf-7330-4488-a0a1-0f2dba675db0?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Fiat 500 1.2 AUT 51KW 2010 Zwart</div>
+        <div class="lp"><b>€4.250</b> · Broek op Langedijk <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/peugeot/m2482102035-peugeot-107-1-0-12v-5dr-2006-zwart" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/be7b96ab-68dc-48fa-a327-088cfa721243?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Peugeot 107 1.0 12V 5DR 2006 Zwart</div>
+        <div class="lp"><b>bid from €2.900</b> · Amsterdam <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/daihatsu/m2482095172-daihatsu-cuore-1-0-5d-2008-zwart" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8d9c8e05-ab1f-4dae-aaaf-82730c198e13?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Daihatsu Cuore 1.0 5D 2008 Zwart</div>
-        <div class="lp"><b>€1.275</b> · Nijmegen <span class="badge">NEW</span></div>
+        <div class="lp"><b>€1.275</b> · Nijmegen</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/renault/m2482079053-renault-clio-1-5-dci-66kw-5-drs-2014-zwart" target="_blank" rel="noopener">
+      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/renault/m2482079053-renault-clio-1-5-dci-66kw-5-drs-2014-zwart" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c2720179-4b4f-4680-b857-bfd1c0339ec9?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Renault Clio 1.5 DCI 66KW 5-DRS 2014 Zwart</div>
-        <div class="lp"><b>€3.500</b> · Lemmer <span class="badge">NEW</span></div>
+        <div class="lp"><b>€3.500</b> · Lemmer</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/opel/m2481994629-opel-corsa-1-4-16v-5d-2010-beige" target="_blank" rel="noopener">
+      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/opel/m2481994629-opel-corsa-1-4-16v-5d-2010-beige" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1f6df0c8-4794-423c-82c6-e18031d0b0b0?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Opel Corsa 1.4 16V 5D 2010 Beige</div>
-        <div class="lp"><b>€2.000</b> · Amsterdam <span class="badge">NEW</span></div>
+        <div class="lp"><b>€2.000</b> · Amsterdam</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/ford/m2481982628-ford-mondeo-2-0-ghia-16v-107kw-5d-2007-blauw" target="_blank" rel="noopener">
+      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/ford/m2481982628-ford-mondeo-2-0-ghia-16v-107kw-5d-2007-blauw" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/20f2b7d4-ad73-4f17-894e-70dbc5de16b2?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Ford Mondeo 2.0 GHIA 16V 107KW 5D 2007 Blauw</div>
-        <div class="lp"><b>bid from €2.250</b> · Rozendaal <span class="badge">NEW</span></div>
+        <div class="lp"><b>bid from €2.250</b> · Rozendaal</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/chevrolet/m2481978928-chevrolet-aveo-1-2-16v-5d-2008-blauw" target="_blank" rel="noopener">
+      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/chevrolet/m2481978928-chevrolet-aveo-1-2-16v-5d-2008-blauw" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/96070f9c-3192-4802-a200-97e1817be5c2?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Chevrolet Aveo 1.2 16V 5D 2008 Blauw</div>
-        <div class="lp"><b>bid from €1.450</b> · Soest <span class="badge">NEW</span></div>
+        <div class="lp"><b>bid from €1.450</b> · Soest</div>
       </a>
       <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/volkswagen/m2481903648-volkswagen-golf-1-2-tsi-77kw-3d-2012-zwart" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/60667cf7-6d88-4294-a7b6-11536b67818e?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Volkswagen Golf 1.2 TSI 77KW 3D 2012 Zwart</div>
         <div class="lp"><b>bid from €4.800</b> · Heerhugowaard <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/skoda/m2481874460-skoda-fabia-1-2-tdi-55kw-combi-2010-zwart" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/90c6983a-a7da-4929-95f0-857ce3caeada?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Skoda Fabia 1.2 TDI 55KW Combi 2010 Zwart</div>
-        <div class="lp"><b>€1.999</b> · Reeuwijk <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/ford/m2481787751-ford-mondeo-2-0-145pk-116-000-km-trekhaak" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/cee4c778-6aba-4a2f-a562-925985baef51?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Ford Mondeo 2.0 145pk | 116.000 km | Trekhaak</div>
-        <div class="lp"><b>bid from €3.450</b> · Arnhem <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/peugeot/m2481698744-peugeot-107-1-0-12v-3dr-automaat-2009" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0ef39a2e-49b0-482c-9cbc-0366b045ef74?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Peugeot 107 1.0 12V 3DR AUTOMAAT 2009</div>
-        <div class="lp"><b>bid from €2.950</b> · Brielle</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/opel/m2481649817-opel-agila-1-2-16v-2003-134-800-km-11-maanden-apk" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/d5d2bead-29d7-40bf-b5a1-0c6dcac9ed66?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Opel Agila 1.2-16V (2003) – 134.800 km – 11 maanden APK!</div>
-        <div class="lp"><b>bid from €1.300</b> · Eemnes</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/ford/m2481644855-ford-s-max-2-5-20v-turbo-162kw-2008-rood" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8d19ea44-5a3f-4ddd-831a-90af2cbf2461?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Ford S-Max 2.5 20V Turbo 162KW 2008 Rood</div>
-        <div class="lp"><b>bid from €3.950</b> · Bennekom</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/mercedes-benz/m2481608148-mercedes-190e-2-0-w201-1985" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/83658f03-19f8-4875-a74d-cefd27f6ac4d?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Mercedes 190e 2.0 w201 1985</div>
-        <div class="lp"><b>bid from €4.000</b> · Nieuwe Niedorp</div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/seat/m2481376328-seat-ibiza-1-2-mpi-69-pk-2013-airco-apk-tot-01-10-2027" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f083c1bb-f697-457f-ab18-4b18ef705aec?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">SEAT Ibiza 1.2 MPI 69 PK | 2013 | Airco | APK tot 01-10-2027</div>
-        <div class="lp"><b>bid from €4.795</b> · Hoogezand <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/auto-s/citroen/m2481370161-citroen-c1" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6d55b81a-ae37-4f07-ae70-a24af0541edb?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Citroen C1</div>
-        <div class="lp"><b>bid from €1.500</b> · Uden</div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/auto-s/mini/m2481331119-mini-cooper-clubman-2008-goed-onderhouden" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3f467fa9-4db4-49de-9136-b6d71a6153aa?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">MINI Cooper Clubman 2008 (goed onderhouden)</div>
-        <div class="lp"><b>bid from €3.500</b> · Schagen <span class="badge">NEW</span></div>
       </a></div>
     <h2 class="sec" style="--c:#dc2626">Motorcycles</h2>
     <div class="grid">
-      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-honda/m2481860921-honda-crf-250-r" target="_blank" rel="noopener">
+      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-bmw/m2482106208-bmw-r-1200-gs-2011-dohc-vario-kofferset-wunderlich-zadel" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/35139fbd-a9bc-4d35-a542-452cdc111176?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">BMW R 1200 GS. 2011. DOHC Vario Kofferset Wunderlich Zadel</div>
+        <div class="lp"><b>€6.950</b> · Lent <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-honda/m2481860921-honda-crf-250-r" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bb5fc389-fd25-44e4-9cad-63d7f4665da7?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Honda CRF 250 R</div>
-        <div class="lp"><b>bid from €4.800</b> · Zuidland <span class="badge">NEW</span></div>
+        <div class="lp"><b>bid from €4.200</b> · Zuidland</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-honda/m2481858806-honda-crf-250-r" target="_blank" rel="noopener">
+      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-honda/m2481858806-honda-crf-250-r" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a56316ac-7b81-45b6-88a7-7d924ccdbf73?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Honda CRF 250 R</div>
-        <div class="lp"><b>bid from €4.800</b> · Zuidland <span class="badge">NEW</span></div>
+        <div class="lp"><b>bid from €4.800</b> · Zuidland</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-kawasaki/m2482059639-kawasaki-z900-abs-scorpion-topstaat-z-900-800-750-1000" target="_blank" rel="noopener">
+      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-yamaha/m2482448557-yamaha-xt660x-supermoto-2012-zwart" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/dbff9a30-ce5d-43bd-ab34-3c8bbcb26759?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Yamaha XT660X Supermoto 2012 - Zwart</div>
+        <div class="lp"><b>€4.500</b> · Maassluis <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-overige-merken/m2482426727-silence-s01-elektrische-motorscooter-2024" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f2af2061-a50b-46a7-9396-263f486a9549?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Silence S01+ elektrische motorscooter - 2024 -</div>
+        <div class="lp"><b>bid from €3.850</b> · Oud-Beijerland <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-overige-merken/m2430066251-gilera-fuoco-500-2013-32-844-km-akrapovic-topkoffer" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4560b5ec-fe4d-409c-9eec-917bb616b0f7?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Gilera Fuoco 500 (2013) | 32.844 km | Akrapovič | Topkoffer</div>
+        <div class="lp"><b>€3.400</b> · Rotterdam <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-suzuki/m2440572197-suzuki-intruder-m1800r" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/525f7cbf-654b-4a8b-8d2e-9dc40079ce3b?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">suzuki intruder m1800r</div>
+        <div class="lp"><b>bid from €7.895</b> · Helmond <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-ducati/m2482207677-ducati-monster-696-abs-2008-zeer-nette-staat" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/0d91a624-61e2-4e19-b4e6-5cfd16b00d17?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Ducati Monster 696 ABS – 2008 – Zeer nette staat</div>
+        <div class="lp"><b>€4.500</b> · Zutphen <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-ktm/m2482206857-ktm-350-sx-f-2023-mooie-uitvoering-extra-plasticset" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/c992ffdd-c08a-4691-9b7c-cdefa8d53ae7?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">KTM 350 SX-F 2023 | Mooie uitvoering | Extra plasticset</div>
+        <div class="lp"><b>€4.250</b> · Zutphen <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-kawasaki/m2482059639-kawasaki-z900-abs-scorpion-topstaat-z-900-800-750-1000" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7084bf22-4bc0-449a-a4bc-0fd3560e6979?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">KAWASAKI Z900 ABS SCORPION TOPSTAAT! (Z 900 800 750 1000)</div>
-        <div class="lp"><b>€7.188</b> · Tilburg <span class="badge">NEW</span></div>
+        <div class="lp"><b>€7.188</b> · Tilburg</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-kawasaki/m2482055494-kawasaki-z650-abs-akrapovic-topstaat-z-650-750-800-900" target="_blank" rel="noopener">
+      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-kawasaki/m2482055494-kawasaki-z650-abs-akrapovic-topstaat-z-650-750-800-900" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5c751897-017e-495d-9111-5ef3c93691db?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">KAWASAKI Z650 ABS AKRAPOVIC TOPSTAAT! (Z 650 750 800 900)</div>
-        <div class="lp"><b>€5.988</b> · Tilburg <span class="badge">NEW</span></div>
+        <div class="lp"><b>€5.988</b> · Tilburg</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-cfmoto/m2482049010-cfmoto-800mt-sport-35kw-a2-nieuwstaat-cf-moto-800-mt" target="_blank" rel="noopener">
+      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-cfmoto/m2482049010-cfmoto-800mt-sport-35kw-a2-nieuwstaat-cf-moto-800-mt" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4b9a73f0-942f-43ff-8b09-a61e8d595513?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">CFMOTO 800MT SPORT 35KW A2 NIEUWSTAAT! CF MOTO 800 MT</div>
-        <div class="lp"><b>€7.488</b> · Tilburg <span class="badge">NEW</span></div>
+        <div class="lp"><b>€7.488</b> · Tilburg</div>
       </a>
       <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-oldtimers/m2481952437-nsu-supermax-1959-osb-250cc-4t" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/28f5e1d8-9abe-4baa-911a-e6d2020730f1?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Nsu Supermax 1959 OSB 250cc 4t</div>
         <div class="lp"><b>bid from €3.049</b> · Doornenburg <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-honda/m2480775511-cbr600rr" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/09fce5e0-273a-40f6-b550-9a7d3de5633b?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">CBR600RR</div>
-        <div class="lp"><b>bid from €7.220</b> · Amsterdam</div>
       </a>
       <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-triumph/m2471981010-triumph-speed-triple-1050" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/bdc0ba16-5f73-4f6f-9b38-98d6950589cd?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
@@ -688,36 +699,6 @@
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6bb031ec-4495-446d-be59-5f5b177a7061?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Yamaha R1 2007</div>
         <div class="lp"><b>€6.500</b> · Moergestel</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-yamaha/m2481579801-yamaha-mt07-techblack-akrapovic-dikste-van-nl-bomvol-opties" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b1e156e3-8e72-4da6-9437-bafd86697579?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">YAMAHA MT07 Techblack Akrapovic DIKSTE van NL BOMVOL Opties</div>
-        <div class="lp"><b>€7.699</b> · Tilburg</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-yamaha/m2481579819-yamaha-mt09-ice-fluo-racing-recent-onderhoud-nieuwe-schijven" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2b4503fa-15e4-4875-814f-fb1c20b6360c?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">YAMAHA MT09 Ice Fluo Racing Recent onderhoud Nieuwe Schijven</div>
-        <div class="lp"><b>€7.799</b> · Tilburg</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-piaggio/m2481490730-piaggio-mp3-500-2014-lt-autorijbewijs-3-mnd-garantie-eindjaa" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fecf2478-dd60-4fdc-8e04-21efcfe65deb?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Piaggio MP3 500 2014 LT Autorijbewijs 3 mnd garantie EINDJAA</div>
-        <div class="lp"><b>€3.999</b> · Nieuwegein</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-buell/m2429278528-buell-x1-lightning-1203cc-nuclear-blue-29-951-km" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/27e7366e-8ea6-4739-ab3e-55a565dd1ec6?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Buell X1 Lightning 1203cc – Nuclear Blue – 29.951 km</div>
-        <div class="lp"><b>€5.950</b> · Venhuizen</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/motoren/motoren-piaggio/m2481357567-piaggio-mp3-400-cc-sport" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7fdffa45-4484-4743-a2e5-104953f590f1?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Piaggio MP3 400 cc Sport</div>
-        <div class="lp"><b>€6.500</b> · 's-Gravenzande</div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/motoren/motoren-yamaha/m2468955697-yamaha-mt07-tracer-700-abs-55dkm-aanbieding" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/ce6e0dc0-3e1f-46aa-a716-1349bb90f9d9?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Yamaha MT07 Tracer 700 ABS 55dkm AANBIEDING</div>
-        <div class="lp"><b>€4.995</b> · Leeuwarden <span class="badge">NEW</span></div>
       </a></div>
     <h2 class="sec" style="--c:#0d9488">Electronics</h2>
     <div class="grid">
@@ -726,75 +707,75 @@
         <div class="lt">TP-Link Deco M4R – Mesh Wi‑Fi set (3 stuks, AC1200)</div>
         <div class="lp"><b>€55</b> · Montfoort</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/audio-tv-en-foto/fotografie-fototassen/m2482002265-canon-schoudertas-voor-camera-en-accessoires" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/289b9d59-89ea-4768-926e-77d740a2e7bf?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Canon schoudertas voor camera en accessoires</div>
-        <div class="lp"><b>bid from €25</b> · De Meern <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/audio-tv-en-foto/fotografie-professionele-apparatuur/m2482451841-elgato-key-light-professionele-studioverlichting" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5e184fe2-540d-4961-b8b9-5bcbc732fedf?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Elgato Key Light - Professionele Studioverlichting</div>
+        <div class="lp"><b>bid from €115</b> · Vroomshoop <span class="badge">NEW</span></div>
       </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/telecommunicatie/zenders-en-ontvangers/m2399244239-reparatie-van-hamradio-apparatuur" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aadc6bd6-98a5-4f27-ae18-db97f992b62a?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Reparatie van Hamradio apparatuur</div>
-        <div class="lp"><b>€1</b> · Oldebroek</div>
+      <a class="listing" href="https://www.marktplaats.nl/v/telecommunicatie/mobiele-telefoons-oordopjes/m2480333434-airpods-pro-3-anc-gloednieuw-en-geseald" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/3ddd9d5f-8da6-4746-ae4f-bd1a3eb80222?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Airpods pro 3 anc Gloednieuw en geseald</div>
+        <div class="lp"><b>€39,99</b> · Rotterdam</div>
       </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/computers-en-software/monitoren/m2481670193-lg-34uc99-w-curved-ultrawide-monitor-34-inch" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8f85eeeb-1e31-42a7-97f3-064c3dbf61c8?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">LG 34UC99-W Curved Ultrawide Monitor 34 inch</div>
-        <div class="lp"><b>bid from €110</b> · Naarden</div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-sony-playstation-2/m2482388498-playstion-2-met-spellen" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/114b23f4-d381-4f0f-8cd6-bb42936f07c8?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">playstion 2 met spellen!</div>
+        <div class="lp"><b>bid from €80</b> · Dinteloord <span class="badge">NEW</span></div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/audio-tv-en-foto/vintage-televisies/m2481985728-samsung-50-full-hd-plasma-tv-in-zeer-goede-staat" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2133d650-4268-45ca-94f2-004e32ffed6d?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Samsung 50&quot; full HD Plasma tv in zeer goede staat !</div>
-        <div class="lp"><b>bid from €150</b> · Dronten <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/computers-en-software/routers-en-modems/m2482438009-tp-link-deco-x20-wi-fi-routers-set-van-4" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/71d64bf2-1d99-4e1d-a12a-46e2cf29c304?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">TP-Link Deco X20 Wi-Fi Routers - Set van 4</div>
+        <div class="lp"><b>bid from €50</b> · Zuidland <span class="badge">NEW</span></div>
       </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/telecommunicatie/powerbanks/m2480850518-uitverkoop-powerbank-30-000-mah" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e0b6c6e9-d46f-4521-871d-cc234a8eac6f?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">UITVERKOOP Powerbank 30.000 mAh</div>
-        <div class="lp"><b>€19,95</b> · Eindhoven</div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/audio-tv-en-foto/videocamera-s-digitaal/m2472872781-2-sony-8mm-tapes-video8-hi8-digital8-geseald-topkwaliteit" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/abcd0150-d0e5-4215-9c51-a7ed1962d39f?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">2 Sony 8mm tapes, Video8 Hi8 Digital8, Geseald, Topkwaliteit</div>
+        <div class="lp"><b>€14,95</b> · 's-Gravenhage <span class="badge">NEW</span></div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/computers-en-software/wifi-versterkers/m2482068939-3x-kpn-superwifi-punten-superwifi-2-0" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e5f61665-551b-474a-a86f-531e5de1eb68?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">3x KPN SuperWifi Punten (SuperWiFi 2.0)</div>
-        <div class="lp"><b>bid from €59,95</b> · Schiedam <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/telecommunicatie/mobiele-telefoons-oordopjes/m2457961114-airpods-4" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/48bb9cba-33fb-468b-af1a-3d821d0e6049?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">AirPods 4</div>
+        <div class="lp"><b>bid from €29,99</b> · Amsterdam <span class="badge">NEW</span></div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/audio-tv-en-foto/luidsprekers/m2479419545-peavey-eurosys-sub-subwoofers-set-van-2" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2bd98148-0b6b-4e06-b59c-4bbfb8786105?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Peavey EuroSys Sub subwoofers - Set van 2</div>
-        <div class="lp"><b>bid from €100</b> · Ulft <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/spelcomputers-en-games/spelcomputers-overige/m2482139025-skylanders-grote-bundel-22-figuren-en-portals" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9cea4942-7e20-4e53-a4c8-8db29f7866b8?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Skylanders Grote Bundel - 22 Figuren en Portals</div>
+        <div class="lp"><b>bid from €35</b> · Nijmegen <span class="badge">NEW</span></div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/telecommunicatie/mobiele-telefoons-oordopjes/m2481880473-apple-airpods-pro-2e-generatie-nieuw-in-seal" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/4efa6f19-4bc8-47bc-afc9-1a04ad387974?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Apple AirPods Pro (2e generatie) - Nieuw in seal</div>
-        <div class="lp"><b>bid from €40</b> · Haarlem <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/computers-en-software/routers-en-modems/m2482428599-sonos-connect-gen-1-draadloze-muziekstreamer" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/cae63df4-76ad-4efa-ac42-e42fe70a5b46?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Sonos Connect Gen 1 - Draadloze Muziekstreamer</div>
+        <div class="lp"><b>€55</b> · Helmond <span class="badge">NEW</span></div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/computers-en-software/harde-schijven/m2469175743-samsung-pm991a-512gb-m-2-nvme-ssd" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/f603649d-d17e-4e1c-b89b-fc946b72fa4e?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Samsung PM991a 512GB M.2 NVMe SSD</div>
-        <div class="lp"><b>€49,95</b> · Amstelveen <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/audio-tv-en-foto/videocamera-s-digitaal/m2481436521-3-sony-mini-dv-premium-bandjes-60-90-min-nieuw-en-geseald" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7c0bfffb-ca0e-43c8-b4e6-3b81aa1d0e2d?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">3 SONY Mini DV PREMIUM bandjes, 60/90 min, Nieuw en geseald!</div>
+        <div class="lp"><b>€21</b> · 's-Gravenhage <span class="badge">NEW</span></div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/audio-tv-en-foto/tuners/m2481779766-yamaha-ct-410-tuner" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/57ab24a3-6f61-497c-805e-20492b40c9e7?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Yamaha CT-410 tuner</div>
-        <div class="lp"><b>€70</b> · Heinenoord <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/telecommunicatie/mobiele-telefoons-oordopjes/m2457967588-airpods-pro-3" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/dda4f7ae-07af-42e3-803c-f9a253381213?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">AirPods Pro 3</div>
+        <div class="lp"><b>bid from €39,99</b> · Amsterdam <span class="badge">NEW</span></div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/telecommunicatie/mobiele-telefoons-oordopjes/m2480150626-airpods-pro-2-anc" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/df03c83a-cfeb-40cc-8bd1-d7f431f68ff4?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">AirPods Pro 2 (ANC)</div>
-        <div class="lp"><b>€30</b> · Wolvega <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/computers-en-software/routers-en-modems/m2464527878-ez-wi-fi-hotspot-extender-v4-voor-camper-boot-caravan" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/28836ef9-a49f-439e-9ae1-6c07c6d7a8d6?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">EZ Wi-Fi Hotspot Extender v4 voor Camper / Boot / Caravan</div>
+        <div class="lp"><b>€50</b> · Rotterdam <span class="badge">NEW</span></div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/computers-en-software/desktop-pc-s/m2111348333-super-sale-i5-desktop-pc-al-vanaf-149-i7-pc-v-a-199" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/aa/aae22381-c8a7-4822-9eaa-1c7d0b71234a?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">SUPER SALE!! i5 desktop PC al vanaf €149 / i7 PC v.a. €199 !</div>
-        <div class="lp"><b>€149</b> · Utrecht <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/audio-tv-en-foto/videocamera-s-digitaal/m2481444837-3-panasonic-mini-dv-cassettes-60-90-nieuw-en-geseald" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/94e7279b-26ea-4ed3-b30b-896793eb193d?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">3 Panasonic Mini DV Cassettes 60/90, Nieuw en Geseald</div>
+        <div class="lp"><b>€17,95</b> · 's-Gravenhage <span class="badge">NEW</span></div>
       </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/audio-tv-en-foto/fotocamera-s-analoog/m2481580304-sekonic-twinmate-l-208-lichtmeter-compleet-als-nieuw" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1c426e16-1c40-4d7f-8e59-8328dd83a121?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Sekonic TwinMate L-208 lichtmeter – compleet, als nieuw</div>
-        <div class="lp"><b>bid from €98</b> · Goor</div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/telecommunicatie/mobiele-telefoons-oordopjes/m2457964705-airpods-2" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9309a3b8-68d8-4423-ad53-3e7dca52a44d?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">AirPods 2</div>
+        <div class="lp"><b>bid from €24,99</b> · Amsterdam <span class="badge">NEW</span></div>
       </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/telecommunicatie/overige-telecommunicatie/m2476065589-te-koop-oppo-pad-neo-grijs-11-4-inch" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/99a5f29a-0d3f-43d9-9b22-d8ae8423e20e?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Te koop OPPO PAD NEO  GRIJS 11.4 inch</div>
-        <div class="lp"><b>€100</b> · Almere</div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/computers-en-software/monitoren/m2482141758-samsung-curved-monitor-24-inch" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/69376bcc-b087-41f6-b2b4-7f43a3b3391f?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Samsung curved monitor - 24 Inch</div>
+        <div class="lp"><b>€50</b> · 's-Gravenhage <span class="badge">NEW</span></div>
       </a></div>
     <h2 class="sec" style="--c:#16a34a">Bikes</h2>
     <div class="grid">
@@ -803,52 +784,72 @@
         <div class="lt">Kinderfiets Loekie blauw 16 inch</div>
         <div class="lp"><b>bid from €80</b> · Den Hoorn</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2482078859-gazelle-orange-special-design-stadsfiets-53-cm-7v" target="_blank" rel="noopener">
+      <a class="listing" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2228930196-grote-partij-batavus-fietsen-ex-rental-alleen-heren" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/94/94bcb236-b796-4506-ac47-27afb85635b2?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Grote partij Batavus fietsen EX RENTAL ALLEEN HEREN</div>
+        <div class="lp"><b>€195</b> · Amsterdam</div>
+      </a>
+      <a class="listing" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2477286759-van-klein-tot-groot-nieuw-en-tweedehands-fietsen-100-euro" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2baf0371-2f81-4300-8d35-12bb8c7b1972?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">van klein tot groot nieuw en tweedehands fietsen 100 euro</div>
+        <div class="lp"><b>€100</b> · Amsterdam</div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2075535999-dames-fietsen-heren-fietsen-oma-fietsen-transportfietsen" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/1a/1a02ea2a-3068-43a7-a1f5-a5a9e4378738?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Dames fietsen heren fietsen oma fietsen transportfietsen</div>
+        <div class="lp"><b>€75</b> · Utrecht <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2482238800-gazelle-orange-c7-damesfiets-frame-61cmzo-goed-als-nieuw" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b8c1b7c8-1626-4e13-bf64-2ee2dfe48f9e?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Gazelle Orange C7+ Damesfiets - frame 61cmZo goed als nieuw</div>
+        <div class="lp"><b>bid from €250</b> · Amersfoort <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2482182454-z-g-o-h-damesfiets-sparta-gallery-7-versn" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/526e2f76-5e0f-4883-9af3-e61e254af91f?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">z.g.o.h. damesfiets SPARTA GALLERY 7 versn</div>
+        <div class="lp"><b>bid from €135</b> · IJlst <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2482078859-gazelle-orange-special-design-stadsfiets-53-cm-7v" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/260d2fd1-a807-4f98-bfbc-a4abc26524a0?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Gazelle Orange Special Design stadsfiets 53 cm 7v</div>
-        <div class="lp"><b>bid from €220</b> · Amersfoort <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2370309429-veloretti-dames-fiets-53cm" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7b/7b43bb1b-dece-499a-a02b-df61daea3228?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Veloretti dames fiets 53cm</div>
-        <div class="lp"><b>€250</b> · Amsterdam <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2481900778-gazelle-esprit-stadsfiets-3-versnellingen-schijfrem" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/20d94ace-7979-4534-aa22-079c3c6d6816?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Gazelle Esprit stadsfiets - 3 versnellingen - Schijfrem</div>
-        <div class="lp"><b>bid from €200</b> · Eindhoven <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2476691189-womenbike-with-handbreak-and-gears-all-bikes-80" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7c3ea9e5-251b-4575-813a-b9e07b8878da?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Womenbike with handbreak and gears// all bikes €80</div>
-        <div class="lp"><b>€80</b> · Amsterdam</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2478269743-ladybike-28-inch-with-handbreaks-and-gears" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9f1fae5e-8814-4373-a3c9-aa8f7db7e32e?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Ladybike 28 inch with handbreaks and gears</div>
-        <div class="lp"><b>€80</b> · Amsterdam</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2480622582-sparta-damesfiets-28-inch-30-fietsen-op-voorraad" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/62295951-709a-4bb0-8ad4-1a8ed5a53b88?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Sparta damesfiets 28 inch// 30+ fietsen op voorraad</div>
-        <div class="lp"><b>€80</b> · Amsterdam</div>
-      </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-dames-damesfietsen/m2464500885-gazelle-damsfiets-28-inch-30-fietsen-op-voorraad" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/16945f5c-d01d-4401-9588-3363436f585e?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Gazelle damsfiets 28 inch// 30+ fietsen op voorraad</div>
-        <div class="lp"><b>€80</b> · Amsterdam</div>
+        <div class="lp"><b>bid from €210</b> · Amersfoort</div>
       </a></div>
     <h2 class="sec" style="--c:#9333ea">Home &amp; furniture</h2>
     <div class="grid">
-      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/kasten-buffetkasten/m2482047672-massief-eikenhouten-buffetkast-eiken-leemkleur" target="_blank" rel="noopener">
+      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/banken-bankstellen/m2482458428-comfortabele-beige-stoffen-tweepersoonsbank" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7424cc09-d69f-4037-a3dc-d72156bb9b34?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Comfortabele beige stoffen tweepersoonsbank</div>
+        <div class="lp"><b>bid from €50</b> · Harmelen <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/slaapkamer-slaapbanken/m2482303217-ikea-asarum-slaapbank-donkergrijs-zo-goed-als-nieuw" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fa940708-5745-46f8-889d-b1a919586f59?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">IKEA Asarum Slaapbank - Donkergrijs - Zo goed als nieuw</div>
+        <div class="lp"><b>bid from €50</b> · Amsterdam <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/tafels-kaptafels/m2482102114-ikea-hemnes-toilettafel-met-spiegel" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/18d99711-3bdf-4d9c-8fc3-1e5a382ede8e?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">IKEA Hemnes toilettafel met spiegel</div>
+        <div class="lp"><b>bid from €99</b> · Hoek van Holland <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/banken-bankstellen/m2482069574-bank-wit-leer-levanto" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/a3449085-e1a9-40e6-88c0-b69206be2bd2?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Bank Wit Leer Levanto</div>
+        <div class="lp"><b>bid from €100</b> · Hellevoetsluis <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing" href="https://www.marktplaats.nl/v/huis-en-inrichting/kasten-buffetkasten/m2482047672-massief-eikenhouten-buffetkast-eiken-leemkleur" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/dd7460bb-029d-490a-ab04-c647dbc6dd7c?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">Massief eikenhouten buffetkast eiken leemkleur</div>
-        <div class="lp"><b>bid from €100</b> · Voorschoten <span class="badge">NEW</span></div>
+        <div class="lp"><b>bid from €100</b> · Voorschoten</div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/keuken-keukenbenodigdheden/m2470686024-nieuw-messerhai-hakmes-28cm-5cr15mov-slijpers-en-borstel" target="_blank" rel="noopener">
+      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/tafels-salontafels/m2481854472-glazen-salontafel-beek-collectie-100x100-cm" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/69388fa6-d4fe-4b80-88bc-98cc13cbe627?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Glazen salontafel Beek Collectie - 100x100 cm</div>
+        <div class="lp"><b>bid from €100</b> · Alkmaar <span class="badge">NEW</span></div>
+      </a>
+      <a class="listing" href="https://www.marktplaats.nl/v/huis-en-inrichting/keuken-keukenbenodigdheden/m2470686024-nieuw-messerhai-hakmes-28cm-5cr15mov-slijpers-en-borstel" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/49c45b5f-a113-40db-823a-78c33133a3d1?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
         <div class="lt">nieuw messerhai Hakmes 28cm 5Cr15MoV  slijpers en borstel</div>
-        <div class="lp"><b>€15</b> · Zaltbommel <span class="badge">NEW</span></div>
+        <div class="lp"><b>€15</b> · Zaltbommel</div>
       </a>
       <a class="listing" href="https://www.marktplaats.nl/v/huis-en-inrichting/keuken-servies/m2481610766-zes-diepe-borden-johnson-brothers-brookshire" target="_blank" rel="noopener">
         <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/839d175c-ce30-4add-88df-50a40caa0467?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
@@ -865,55 +866,30 @@
         <div class="lt">Bank</div>
         <div class="lp"><b>€100</b> · Heerenveen</div>
       </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/huis-en-inrichting/bureaus/m2481216088-hoek-bureau" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2d580910-9a03-4755-b430-7c2f71dbe488?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Hoek bureau</div>
-        <div class="lp"><b>bid from €100</b> · Lottum</div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/slaapkamer-slaapbanken/m2482474573-stijlvolle-grijze-slaapbank-twijfelaar" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/2bee1f89-15aa-4d8d-ab34-469a41709bf2?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Stijlvolle grijze slaapbank / twijfelaar</div>
+        <div class="lp"><b>€75</b> · Dordrecht <span class="badge">NEW</span></div>
       </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/huis-en-inrichting/bureaustoelen/m2475578833-4x-hag-sofi-ergonomische-bureaustoel-nieuwprijs-1-800" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/fa39803d-b8d7-40b3-b079-84f56e0b3fa7?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">4x hag Sofi ergonomische bureaustoel, nieuwprijs € 1.800</div>
-        <div class="lp"><b>bid from €100</b> · Berkel-Enschot</div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/keuken-keukenbenodigdheden/m2482460060-leuke-messenset-te-koop" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/9dee8cd6-3f4e-494d-aed9-3109264ca01b?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Leuke messenset te koop</div>
+        <div class="lp"><b>bid from €15</b> · Warffum <span class="badge">NEW</span></div>
       </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/huis-en-inrichting/tafels-salontafels/m2480964734-salon-tafel" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/95db1294-dee0-4ed0-81f8-218fce56568b?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Salon tafel</div>
-        <div class="lp"><b>bid from €65</b> · Venlo</div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/woonaccessoires-vazen/m2481629139-grote-zilverkleurige-marrokaanse-vaas" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/82334688-557f-4bf8-a6eb-5c158b52d496?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Grote zilverkleurige marrokaanse vaas.</div>
+        <div class="lp"><b>bid from €35</b> · Deventer <span class="badge">NEW</span></div>
       </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/overige-huis-en-inrichting/m2479641358-houten-hangstoel-globo-natura-wit-inclusief-kussens" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5a51258f-fa09-43ec-86ff-a42cffc78492?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Houten hangstoel Globo Natura wit inclusief kussens</div>
-        <div class="lp"><b>bid from €100</b> · Leidschendam <span class="badge">NEW</span></div>
+      <a class="listing" href="https://www.marktplaats.nl/v/huis-en-inrichting/tafels-salontafels/m2475144410-unieke-italiaanse-moderne-salontafel" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/6dba4c29-73fb-416b-9c73-2875a4decb7d?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">Unieke italiaanse, moderne salontafel</div>
+        <div class="lp"><b>bid from €75</b> · Hoofddorp</div>
       </a>
-      <a class="listing" href="https://www.marktplaats.nl/v/huis-en-inrichting/woonaccessoires-prullenbakken/m2469992158-nexus-afvalbak-afvalscheidingsbak-prullenbakken-10st" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/93046135-14b2-4249-b6f2-4037b6a7ead1?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Nexus afvalbak / afvalscheidingsbak / Prullenbakken, 10st</div>
-        <div class="lp"><b>€49</b> · De Kwakel</div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/bureaus/m2472189284-instelbaar-bureau-met-kabelgoot-160x80xh64-84-cm-75-stuks" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/7c21a81d-cde7-4875-91fb-fa7a0f8258af?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Instelbaar Bureau met kabelgoot 160x80xH64-84 cm– 75 stuks</div>
-        <div class="lp"><b>€79</b> · De Kwakel <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/bureaus/m2474973912-gispen-tm-bureau-met-slinger-en-kabelgoot-160x80-cm-200st" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/8b6e1155-de2c-4268-830e-1eaa009f3706?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Gispen TM bureau met slinger en kabelgoot – 160x80 cm, 200st</div>
-        <div class="lp"><b>€99</b> · De Kwakel <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/woonaccessoires-kandelaars-en-kaarsen/m2472087632-theelichtjes" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/b3d028ff-cd31-41a4-a18e-1b4744008fe5?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">theelichtjes</div>
-        <div class="lp"><b>€1</b> · Gilze <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/lampen-tafellampen/m2482074350-japanse-style-shoji-lamp" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/e45c30c3-8773-4eff-be54-29863fd906da?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">japanse style Shoji lamp</div>
-        <div class="lp"><b>€100</b> · Kerkrade <span class="badge">NEW</span></div>
-      </a>
-      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/woonaccessoires-wandplanken-en-boekenplanken/m2482071443-robuuste-wandplanken-van-oud-eiken-unieke-planken-op-maat" target="_blank" rel="noopener">
-        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/898bedc8-8be9-4a6d-a74c-d82324d9ece3?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
-        <div class="lt">Robuuste wandplanken van oud eiken, unieke planken op maat!</div>
-        <div class="lp"><b>€55</b> · Haastrecht <span class="badge">NEW</span></div>
+      <a class="listing new" href="https://www.marktplaats.nl/v/huis-en-inrichting/kasten-schoenenkasten/m2482438716-ikea-trones-schoenenkast-in-zeer-goede-staat" target="_blank" rel="noopener">
+        <img src="https://images.marktplaats.com/api/v1/hz-mp-pro-listing/images/5a62f014-0337-49e0-8ccd-45a947bcdb67?rule=ecg_mp_eps$_82.jpg" alt="" loading="lazy">
+        <div class="lt">IKEA TRONES schoenenkast in zeer goede staat</div>
+        <div class="lp"><b>€30</b> · Herten <span class="badge">NEW</span></div>
       </a></div></section>
 </div>
 <script>
